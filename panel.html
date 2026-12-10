@@ -1,0 +1,25 @@
+<section class="tour-card" lang="vi" aria-label="Bản đồ du lịch Hà Nội">
+  <header><strong>Du lịch Hà Nội</strong><button id="close-place" hidden aria-label="Đóng thông tin">×</button></header>
+  <p id="guide">Chọn một điểm trên bản đồ để xem địa điểm và tìm đường.</p>
+  <article id="place" hidden>
+    <small id="category"></small>
+    <h2 id="place-name"></h2><p id="address"></p>
+    <figure hidden><img id="photo" alt=""><figcaption></figcaption></figure>
+    <fieldset><legend>Từ vị trí của bạn</legend><div id="modes"></div></fieldset>
+    <p id="route-status" role="status"></p>
+  </article>
+  <form id="origin-form" hidden>
+    <fieldset><legend>Nhập điểm xuất phát</legend>
+      <p id="origin-hint">Nhập tọa độ hoặc chạm vào bản đồ để điền hai ô.</p>
+      <div class="coordinates">
+        <label>Vĩ độ<input id="origin-lat" type="number" step="any" min="-90" max="90" required placeholder="21.0285"></label>
+        <label>Kinh độ<input id="origin-lon" type="number" step="any" min="-180" max="180" required placeholder="105.8542"></label>
+      </div>
+      <button type="submit">Dùng vị trí này</button>
+    </fieldset>
+  </form>
+  <div id="origin-actions" hidden>
+    <button type="button" id="edit-origin">Sửa điểm xuất phát</button>
+    <button type="button" id="use-gps">Dùng lại GPS</button>
+  </div>
+</section>
