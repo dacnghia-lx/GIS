@@ -8,6 +8,7 @@ const panel = byId("place");
 const status = byId("route-status");
 const routeLayer = L.layerGroup().addTo(map);
 let destination;
+const lodgingBuffer = L.layerGroup().addTo(map);
 let request;
 let lastCall = 0;
 const originForm = byId("origin-form");
@@ -67,6 +68,7 @@ function clearRoute() {
 }
 
 function closePlace() {
+  lodgingBuffer.clearLayers();
   clearRoute();
   selectedMode = null;
   originForm.hidden = true;
@@ -80,7 +82,19 @@ map.on("overlayremove", event => {
   if (event.name === destination?.category) closePlace();
 });
 
-function showPlace(name, category, street, lat, lon, photo, credit, sourceUrl, licenseUrl) {
+function showPlace(name, category, street, lat, lon, photo, credit, sourceUrl, licenseUrl, nearby) {
+  lodgingBuffer.clearLayers();
+  const summary = byId("nearby-summary");
+  summary.hidden = !nearby;
+  if (nearby) {
+    const circle = L.circle([lat, lon], {
+      radius: 1000, color: "#d5a514", weight: 2, fillColor: "#ffdc65",
+      fillOpacity: 0.24, interactive: false
+    }).addTo(lodgingBuffer);
+    summary.textContent = "Trong bán kính 1 km có " + nearby.culture +
+      " điểm văn hóa và " + nearby.leisure + " điểm giải trí.";
+    map.fitBounds(circle.getBounds(), {padding: [28, 28]});
+  }
   clearRoute();
   selectedMode = null;
   originForm.hidden = true;

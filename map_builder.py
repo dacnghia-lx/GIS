@@ -28,7 +28,7 @@ def build_map(groups, images, nearby=None):
     for icon, (label, color, rows) in zip(("book", "film", "shopping-cart", "bed"), groups):
         layer = folium.FeatureGroup(label).add_to(result)
         cluster = MarkerCluster().add_to(layer)
-        for _, row in rows.iterrows():
+        for index, row in rows.iterrows():
             row = row.dropna()
             name = str(row.get("name", "Không tên")).strip()
             lat, lon = row.geometry.y, row.geometry.x
@@ -41,6 +41,9 @@ def build_map(groups, images, nearby=None):
                     photo = f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode()
             data = [name, label, str(row.get("addr_street", row.get("addr_stree", ""))), lat, lon,
                     photo, credit, source_url, license_url]
+            if index in nearby.index:
+                data.append({"culture": int(nearby.at[index, "culture"]),
+                             "leisure": int(nearby.at[index, "leisure"])})
             payload = json.dumps(data).replace("<", r"\u003c")
             scripts.append(f"{marker.get_name()}.on('click', () => showPlace(...{payload}));")
     locate = LocateControl(strings={"title": "Vị trí của tôi"}).add_to(result)

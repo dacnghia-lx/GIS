@@ -49,7 +49,7 @@ Bộ HOT ban đầu có 3.171 điểm, mã OSM khác nhau. Chương trình bỏ 
 
 - Mở **Phân tích 1708 địa điểm** để xem tỷ lệ trên tổng số POI đã phân nhóm. Mỗi điểm thuộc đúng một nhóm. Khi nhãn chồng lấn, ưu tiên văn hóa, lưu trú, giải trí rồi mua sắm.
 - Bật **Mật độ địa điểm** để xem heatmap của toàn bộ POI đã phân nhóm. Mỗi điểm có trọng số bằng nhau. Có thể tắt các lớp marker để nhìn rõ mật độ. Mật độ mua sắm ảnh hưởng lớn tới kết quả do nhóm này chiếm 74,00%.
-- Bật **Vùng đệm lưu trú · 1 km** để xem các vòng tròn; đưa chuột lên vòng tròn để xem số điểm văn hóa và giải trí. Phép đếm dùng khoảng cách phẳng ≤ 1.000 m trong UTM 48N (EPSG:32648), gồm cả điểm ở biên. Đây là bán kính đường chim bay.
+- Chọn một biểu tượng giường màu tím để xem vòng vàng bán kính 1 km quanh cơ sở lưu trú đó. Bảng địa điểm cho biết số điểm văn hóa và giải trí trong vòng. Chọn cơ sở khác để chuyển vòng vàng, hoặc đóng bảng để ẩn vòng. Phép đếm dùng khoảng cách đường chim bay ≤ 1.000 m trong UTM 48N (EPSG:32648), gồm cả điểm ở biên.
 - [CSV kết quả](./hanoi_tourism_with_images_buffer_1km.csv) có một dòng cho mỗi cơ sở lưu trú, gồm mã, tên, tọa độ và số điểm từng nhóm. Có 316/379 cơ sở đạt ít nhất 5 điểm (83,38%) và 21 cơ sở có 0 điểm. Mẫu số gồm toàn bộ cơ sở lưu trú đã phân nhóm, không giới hạn quận trung tâm. Khi đổi `--output`, CSV được ghi cạnh HTML với hậu tố `_buffer_1km.csv`.
 
 ## Tạo lại bản đồ trên Windows
