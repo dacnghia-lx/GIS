@@ -2,6 +2,37 @@
 
 Dự án tạo bản đồ HTML từ dữ liệu địa điểm Hà Nội. Nhấn vào điểm để xem thông tin, ảnh nếu có và tìm đường từ vị trí của bạn.
 
+## Luồng hoạt động
+
+Python tính sẵn các thống kê GIS khi chạy `main.py`. Khi người dùng chọn điểm đến và phương tiện, trình duyệt mới gửi yêu cầu tìm đường đến OSRM.
+
+```mermaid
+flowchart TD
+    subgraph build["Tạo bản đồ bằng Python"]
+        run["Chạy main.py"] --> input["Đọc GeoJSON đầu vào"]
+        extra["Địa danh bổ sung"] -->|Chỉ với dữ liệu mặc định| input
+        input --> groups["Lọc điểm Hà Nội, bỏ trùng và phân thành 4 nhóm"]
+        groups --> nearby["Đếm điểm văn hóa và giải trí trong bán kính 1 km quanh từng cơ sở lưu trú"]
+        nearby --> csv["Xuất CSV kết quả theo cơ sở lưu trú"]
+        groups --> render["Folium tạo bản đồ, biểu đồ tỷ lệ và lớp mật độ"]
+        nearby -->|Lớp vùng đệm| render
+        photos["CSV nguồn ảnh và tệp ảnh"] -->|Ghép theo tên địa điểm| render
+        render --> html["hanoi_tourism_with_images.html"]
+    end
+
+    subgraph browser["Sử dụng bản đồ trong trình duyệt"]
+        openMap["Mở bản đồ"] --> explore["Lọc nhóm, xem ảnh và bật các lớp phân tích"]
+        openMap --> selectPoi["Chọn địa điểm và phương tiện"]
+        selectPoi --> origin["Lấy vị trí GPS hoặc dùng điểm xuất phát đã nhập"]
+        origin -->|GPS lỗi| manual["Nhập tọa độ hoặc chọn điểm trên bản đồ"]
+        origin -->|Có tọa độ| route["Gọi OSRM theo phương tiện"]
+        manual --> route
+        route --> result["Vẽ tuyến, hiển thị từng chặng và ước tính thời gian theo t = d/v"]
+    end
+
+    html --> openMap
+```
+
 ## Bản đồ từ dữ liệu HOT
 
 Mở [hanoi_tourism_with_images.html](./hanoi_tourism_with_images.html) để xem 1.708 địa điểm. Bốn lớp gồm Văn hóa - Lịch sử (34), Vui chơi - Giải trí (31), Mua sắm (1.264) và Lưu trú - Nghỉ dưỡng (379). Trình duyệt cần Internet để tải bản đồ nền, thư viện giao diện và tuyến đường.
