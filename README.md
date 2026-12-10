@@ -6,7 +6,7 @@ Dự án tạo bản đồ HTML từ dữ liệu địa điểm Hà Nội. Nhấ
 
 Mở [hanoi_tourism_with_images.html](./hanoi_tourism_with_images.html) để xem 1.652 địa điểm. Bốn lớp gồm Văn hóa - Lịch sử (7), Vui chơi - Giải trí (15), Mua sắm (1.262) và Lưu trú - Nghỉ dưỡng (368). Trình duyệt cần Internet để tải bản đồ nền, thư viện giao diện và tuyến đường.
 
-[Bản GeoPackage toàn quốc](./data/hotosm_vnm_points_of_interest_osm_gpkg.zip) dùng dữ liệu OpenStreetMap ngày 01/12/2026, do HOT xuất ngày 03/12/2026. Trong 138.468 đối tượng có 94.794 đối tượng dạng điểm. [Tệp GeoJSON Hà Nội](./data/hanoi_poi.geojson) giữ 3.171 điểm có `addr_city` chứa đúng chuỗi `Hà Nội`. Trong số đó, 1.519 điểm nằm ngoài bốn nhóm nên chỉ có trong GeoJSON. Điểm thiếu tên thành phố hoặc ghi theo cách khác có thể bị bỏ sót.
+[Bản GeoPackage toàn quốc](https://github.com/dacnghia-lx/GIS/raw/3729c317c61359491dad223d4e72799116e08699/data/hotosm_vnm_points_of_interest_osm_gpkg.zip) dùng dữ liệu OpenStreetMap ngày 01/12/2026, do HOT xuất ngày 03/12/2026. Trong 138.468 đối tượng có 94.794 đối tượng dạng điểm. [Tệp GeoJSON Hà Nội](./data/hanoi_poi.geojson) giữ 3.171 điểm có `addr_city` chứa đúng chuỗi `Hà Nội`. Trong số đó, 1.519 điểm nằm ngoài bốn nhóm nên chỉ có trong GeoJSON. Điểm thiếu tên thành phố hoặc ghi theo cách khác có thể bị bỏ sót.
 
 Dữ liệu © OpenStreetMap contributors, giấy phép [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Bộ POI Việt Nam của HOT trên HDX](https://data.humdata.org/dataset/hotosm_vnm_points_of_interest).
 
