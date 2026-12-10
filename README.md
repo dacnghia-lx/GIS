@@ -4,11 +4,22 @@ Dự án tạo bản đồ HTML từ dữ liệu địa điểm Hà Nội. Nhấ
 
 ## Bản đồ từ dữ liệu HOT
 
-Mở [hanoi_tourism_with_images.html](./hanoi_tourism_with_images.html) để xem 1.652 địa điểm. Bốn lớp gồm Văn hóa - Lịch sử (7), Vui chơi - Giải trí (15), Mua sắm (1.262) và Lưu trú - Nghỉ dưỡng (368). Trình duyệt cần Internet để tải bản đồ nền, thư viện giao diện và tuyến đường.
+Mở [hanoi_tourism_with_images.html](./hanoi_tourism_with_images.html) để xem 1.708 địa điểm. Bốn lớp gồm Văn hóa - Lịch sử (34), Vui chơi - Giải trí (31), Mua sắm (1.264) và Lưu trú - Nghỉ dưỡng (379). Trình duyệt cần Internet để tải bản đồ nền, thư viện giao diện và tuyến đường.
 
-[Bản GeoPackage toàn quốc](https://github.com/dacnghia-lx/GIS/raw/3729c317c61359491dad223d4e72799116e08699/data/hotosm_vnm_points_of_interest_osm_gpkg.zip) dùng dữ liệu OpenStreetMap ngày 01/12/2026, do HOT xuất ngày 03/12/2026. Trong 138.468 đối tượng có 94.794 đối tượng dạng điểm. [Tệp GeoJSON Hà Nội](./data/hanoi_poi.geojson) giữ 3.171 điểm có `addr_city` chứa đúng chuỗi `Hà Nội`. Trong số đó, 1.519 điểm nằm ngoài bốn nhóm nên chỉ có trong GeoJSON. Điểm thiếu tên thành phố hoặc ghi theo cách khác có thể bị bỏ sót.
+[Bản GeoPackage toàn quốc](https://github.com/dacnghia-lx/GIS/raw/3729c317c61359491dad223d4e72799116e08699/data/hotosm_vnm_points_of_interest_osm_gpkg.zip) dùng dữ liệu OpenStreetMap ngày 01/12/2026, do HOT xuất ngày 03/12/2026. Trong 138.468 đối tượng có 94.794 đối tượng dạng điểm. [Tệp GeoJSON Hà Nội](./data/hanoi_poi.geojson) giữ 3.171 điểm có `addr_city` chứa đúng chuỗi `Hà Nội`. Trong số đó, 1.469 điểm nằm ngoài bốn nhóm nên chỉ có trong GeoJSON. Điểm thiếu tên thành phố hoặc ghi theo cách khác có thể bị bỏ sót.
 
 Dữ liệu © OpenStreetMap contributors, giấy phép [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Bộ POI Việt Nam của HOT trên HDX](https://data.humdata.org/dataset/hotosm_vnm_points_of_interest).
+
+## Rà soát dữ liệu và kết quả GIS
+
+Bộ HOT ban đầu có 3.171 điểm, mã OSM khác nhau. Chương trình bỏ hình học thiếu hoặc không hợp lệ, loại bản ghi trùng mã hoặc trùng tên, tọa độ và nhãn. Các điểm cùng tên ở vị trí khác nhau vẫn được giữ. Sau phân loại có 1.702 điểm HOT gốc và 6 địa danh bổ sung. Đây là tập POI thu thập được, chưa đại diện cho toàn bộ địa điểm hay lượng khách du lịch Hà Nội.
+
+[Tệp địa danh bổ sung](./data/hanoi_landmarks.geojson) ghi mã và nguồn từng điểm. Bảo tàng Dân tộc học, Lăng Chủ tịch Hồ Chí Minh, Nhà hát Lớn và Công viên Thủ Lệ dùng điểm nằm bên trong vùng tương ứng của bản HOT toàn quốc. Văn Miếu dùng tọa độ Wikidata và Hồ Hoàn Kiếm dùng tọa độ địa danh công bố trên Wikipedia. Đây là vị trí đại diện, có thể khác cổng vào. Chỉ bộ dữ liệu mặc định được ghép sáu địa danh này.
+
+- Mở **Phân tích 1708 địa điểm** để xem tỷ lệ trên tổng số POI đã phân nhóm. Mỗi điểm thuộc đúng một nhóm. Khi nhãn chồng lấn, ưu tiên văn hóa, lưu trú, giải trí rồi mua sắm.
+- Bật **Mật độ địa điểm** để xem heatmap của toàn bộ POI đã phân nhóm. Mỗi điểm có trọng số bằng nhau. Có thể tắt các lớp marker để nhìn rõ mật độ. Mật độ mua sắm ảnh hưởng lớn tới kết quả do nhóm này chiếm 74,00%.
+- Bật **Vùng đệm lưu trú · 1 km** để xem các vòng tròn; đưa chuột lên vòng tròn để xem số điểm văn hóa và giải trí. Phép đếm dùng khoảng cách phẳng ≤ 1.000 m trong UTM 48N (EPSG:32648), gồm cả điểm ở biên. Đây là bán kính đường chim bay.
+- [CSV kết quả](./hanoi_tourism_with_images_buffer_1km.csv) có một dòng cho mỗi cơ sở lưu trú, gồm mã, tên, tọa độ và số điểm từng nhóm. Có 316/379 cơ sở đạt ít nhất 5 điểm (83,38%) và 21 cơ sở có 0 điểm. Mẫu số gồm toàn bộ cơ sở lưu trú đã phân nhóm, không giới hạn quận trung tâm. Khi đổi `--output`, CSV được ghi cạnh HTML với hậu tố `_buffer_1km.csv`.
 
 ## Tạo lại bản đồ trên Windows
 
@@ -36,7 +47,7 @@ Chọn địa điểm, nhấn **Ô tô**, **Xe đạp** hoặc **Đi bộ** rồ
 
 Nếu GPS không lấy được vị trí (kể cả khi bạn từ chối cấp quyền), bản đồ mở mục **Nhập điểm xuất phát**. Điền vĩ độ và kinh độ hoặc nhấn vào bản đồ để điền tọa độ, rồi chọn **Dùng vị trí này**. Nếu đã chọn phương tiện, tuyến đường sẽ tự cập nhật. Điểm xuất phát này dùng được cho các tuyến tiếp theo trong lần mở bản đồ hiện tại. Chọn **Sửa điểm xuất phát** để đổi tọa độ hoặc **Dùng lại GPS** để định vị lại.
 
-Thời gian ước tính theo `t = d/v`. Khoảng cách `d` là chiều dài tuyến OSRM tính bằng km. Vận tốc giả định là 30 km/h cho ô tô, 15 km/h cho xe đạp và 5 km/h cho đi bộ. Bản đồ đổi giờ sang phút rồi làm tròn lên. Ước tính chưa tính tình trạng giao thông.
+Thời gian ước tính theo `t = d/v`. Khoảng cách `d` là chiều dài tuyến OSRM tính bằng km. Vận tốc giả định là 40 km/h cho ô tô, 15 km/h cho xe đạp và 5 km/h cho đi bộ. Bản đồ đổi giờ sang phút rồi làm tròn lên. Ước tính chưa tính tình trạng giao thông.
 
 ## Còn thiếu gì để chạy?
 
@@ -59,14 +70,16 @@ Start-Process .\hanoi-demo.html
 
 Dữ liệu cần có hệ tọa độ (CRS) để chương trình chuyển sang WGS 84. Chương trình yêu cầu đủ bốn cột `addr_city`, `tourism`, `amenity`, `shop`. Mỗi điểm có thể để trống các thuộc tính phân loại không dùng. Hai cột tùy chọn `name` và `addr_street` (hoặc `addr_stree` trong shapefile) cung cấp tên và địa chỉ hiển thị.
 
-Nếu bản đồ có nền nhưng thiếu điểm, kiểm tra hình học là `Point` có tọa độ, `addr_city` chứa đúng chuỗi `Hà Nội` (phân biệt hoa thường), và điểm khớp ít nhất một điều kiện sau.
+Nếu bản đồ có nền nhưng thiếu điểm, kiểm tra hình học là `Point` có tọa độ, `addr_city` chứa đúng chuỗi `Hà Nội` (không phân biệt hoa thường), và điểm khớp ít nhất một điều kiện sau.
 
 | Lớp bản đồ | Điều kiện |
 | --- | --- |
-| Văn hóa - Lịch sử | `tourism` là `museum`, `artwork`, `heritage`, `monument`, `temple` hoặc `place_of_worship` |
-| Vui chơi - Giải trí | `tourism` là `attraction`, `theme_park`, `zoo`, `park` hoặc `amenity` là `cinema`, `theatre` |
-| Mua sắm | `shop` có giá trị khác chuỗi rỗng |
-| Lưu trú - Nghỉ dưỡng | `tourism` là `hotel`, `guest_house`, `hostel` hoặc `resort` |
+| Văn hóa - Lịch sử | Bảo tàng, phòng trưng bày, tác phẩm nghệ thuật, di sản, tượng đài, đền, nơi thờ tự và trung tâm nghệ thuật |
+| Vui chơi - Giải trí | Điểm tham quan, công viên, vườn thú, thủy cung, điểm dã ngoại, rạp phim, nhà hát, câu lạc bộ đêm, karaoke và casino |
+| Mua sắm | Cửa hàng có nhãn khác rỗng, `no`, `vacant`; hoặc chợ có nhãn `amenity=marketplace` |
+| Lưu trú - Nghỉ dưỡng | Khách sạn, nhà khách, hostel, resort, căn hộ du lịch, motel và chalet |
+
+Danh sách giá trị OSM cụ thể nằm trong [places.py](./places.py).
 
 ### Thêm ảnh tùy chọn
 

@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79884026629223,
+          21.04007745
+        ]
+      },
+      "properties": {
+        "id": "way/339936730",
+        "name": "Bảo tàng Dân tộc học Việt Nam",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/339936730"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83468878252572,
+          21.0367831
+        ]
+      },
+      "properties": {
+        "id": "way/37625751",
+        "name": "Lăng Chủ tịch Hồ Chí Minh",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/37625751"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85783435097258,
+          21.02420215
+        ]
+      },
+      "properties": {
+        "id": "way/37933050",
+        "name": "Nhà hát Lớn",
+        "landmark_group": "leisure",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/37933050"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.80670201528105,
+          21.03054045
+        ]
+      },
+      "properties": {
+        "id": "way/28945667",
+        "name": "Công viên Thủ Lệ",
+        "landmark_group": "leisure",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/28945667"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8355611111111,
+          21.02861111111111
+        ]
+      },
+      "properties": {
+        "id": "wikidata/Q1202019",
+        "name": "Văn Miếu – Quốc Tử Giám",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.wikidata.org/wiki/Q1202019"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8525,
+          21.02889
+        ]
+      },
+      "properties": {
+        "id": "landmark/ho-hoan-kiem",
+        "name": "Hồ Hoàn Kiếm",
+        "landmark_group": "leisure",
+        "addr_city": "Hà Nội",
+        "source": "https://en.wikipedia.org/wiki/Ho%C3%A0n_Ki%E1%BA%BFm_Lake"
+      }
+    }
+  ]
+}

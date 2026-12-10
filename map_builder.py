@@ -4,6 +4,8 @@ import json
 import mimetypes
 from pathlib import Path
 
+from spatial_analysis import add_analysis, nearby_counts
+
 import folium
 from folium.plugins import LocateControl, MarkerCluster
 
@@ -17,17 +19,20 @@ def read_images(csv_path):
                 for row in csv.DictReader(source) if row["image_path"].strip()}
 
 
-def build_map(groups, images):
+def build_map(groups, images, nearby=None):
     result = folium.Map(location=[21.0285, 105.8542], zoom_start=12, tiles="OpenStreetMap")
+    if nearby is None:
+        nearby = nearby_counts(groups)
+    analysis_panel = add_analysis(result, groups, nearby)
     scripts = []
-    for label, color, rows in groups:
+    for icon, (label, color, rows) in zip(("book", "film", "shopping-cart", "bed"), groups):
         layer = folium.FeatureGroup(label).add_to(result)
         cluster = MarkerCluster().add_to(layer)
         for _, row in rows.iterrows():
             row = row.dropna()
             name = str(row.get("name", "Không tên")).strip()
             lat, lon = row.geometry.y, row.geometry.x
-            marker = folium.Marker([lat, lon], icon=folium.Icon(color=color)).add_to(cluster)
+            marker = folium.Marker([lat, lon], icon=folium.Icon(color=color, icon=icon, prefix="fa")).add_to(cluster)
             path, credit, source_url, license_url = images.get(name, (None, "", "", ""))
             photo = None
             if path and path.is_file():
@@ -44,7 +49,7 @@ def build_map(groups, images):
     assets = Path(__file__).parent
     root.header.add_child(folium.Element("<title>Bản đồ du lịch Hà Nội</title><style>" +
                                          (assets / "ui.css").read_text(encoding="utf8") + "</style>"))
-    root.html.add_child(folium.Element((assets / "panel.html").read_text(encoding="utf8")))
+    root.html.add_child(folium.Element((assets / "panel.html").read_text(encoding="utf8").replace("<!-- analysis -->", analysis_panel)))
     js = (assets / "ui.js").read_text(encoding="utf8")
     setup = f"const map = {result.get_name()};\nconst locateControl = {locate.get_name()};\n"
     root.script.add_child(folium.Element("document.addEventListener('DOMContentLoaded', () => {\n" +

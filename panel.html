@@ -1,12 +1,14 @@
 <section class="tour-card" lang="vi" aria-label="Bản đồ du lịch Hà Nội">
   <header><strong>Du lịch Hà Nội</strong><button id="close-place" hidden aria-label="Đóng thông tin">×</button></header>
   <p id="guide">Chọn một điểm trên bản đồ để xem địa điểm và tìm đường.</p>
+  <!-- analysis -->
   <article id="place" hidden>
     <small id="category"></small>
     <h2 id="place-name"></h2><p id="address"></p>
     <figure hidden><img id="photo" alt=""><figcaption></figcaption></figure>
     <fieldset><legend>Từ vị trí của bạn</legend><div id="modes"></div></fieldset>
     <p id="route-status" role="status"></p>
+    <details id="directions" hidden><summary>Chỉ dẫn từng chặng</summary><ol></ol></details>
   </article>
   <form id="origin-form" hidden>
     <fieldset><legend>Nhập điểm xuất phát</legend>

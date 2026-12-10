@@ -1,5 +1,5 @@
 const modes = [
-  {label: "Ô tô", speed: 30, server: "https://router.project-osrm.org"},
+  {label: "Ô tô", speed: 40, server: "https://router.project-osrm.org"},
   {label: "Xe đạp", speed: 15, server: "https://routing.openstreetmap.de/routed-bike"},
   {label: "Đi bộ", speed: 5, server: "https://routing.openstreetmap.de/routed-foot"}
 ];
@@ -61,6 +61,8 @@ function clearRoute() {
   request?.abort();
   routeLayer.clearLayers();
   status.textContent = "";
+  byId("directions").hidden = true;
+  byId("directions").querySelector("ol").replaceChildren();
   for (const button of byId("modes").children) button.setAttribute("aria-pressed", "false");
 }
 
@@ -158,7 +160,7 @@ async function findRoute(mode, button) {
     const coordinates = [coords.longitude, coords.latitude].join(",") + ";" + [target.lon, target.lat].join(",");
     timeout = setTimeout(() => controller.abort("timeout"), 20000);
     const response = await fetch(mode.server + "/route/v1/driving/" + coordinates +
-      "?overview=full&geometries=geojson", {signal});
+      "?overview=full&geometries=geojson&steps=true", {signal});
     if (!response.ok && response.status !== 400) throw new Error("Dịch vụ định tuyến đang bận. Hãy thử lại.");
     const data = await response.json();
     const route = data.routes?.[0];
@@ -169,6 +171,22 @@ async function findRoute(mode, button) {
     const minutes = Math.ceil(60 * km / mode.speed);
     status.textContent = mode.label + " · " + km.toLocaleString("vi-VN", {maximumFractionDigits:2}) +
       " km · Khoảng " + minutes + " phút (" + mode.speed + " km/h)";
+    const directions = byId("directions");
+    const turns = {left:"trái", right:"phải", straight:"thẳng", "slight left":"chếch trái",
+      "slight right":"chếch phải", "sharp left":"gấp trái", "sharp right":"gấp phải", uturn:"quay đầu"};
+    for (const leg of route.legs) {
+      for (const step of leg.steps || []) {
+        const maneuver = step.maneuver;
+        let action = turns[maneuver.modifier] ? "Đi " + turns[maneuver.modifier] : "Đi tiếp";
+        if (maneuver.type === "depart") action = "Xuất phát";
+        if (maneuver.type === "arrive") action = "Đến điểm đích";
+        if (maneuver.exit) action = "Ra khỏi vòng xuyến tại lối " + maneuver.exit;
+        const item = document.createElement("li");
+        item.textContent = [action, step.name, Math.round(step.distance) + " m"].filter(Boolean).join(" · ");
+        directions.querySelector("ol").append(item);
+      }
+    }
+    directions.hidden = !directions.querySelector("li");
     const card = panel.parentElement;
     const mobile = window.innerWidth <= 520;
     map.fitBounds(line.getBounds().extend(origin).extend([target.lat,target.lon]), {
