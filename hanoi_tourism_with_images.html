@@ -214,18 +214,14 @@
   <header><strong>Du lịch Hà Nội</strong><button id="close-place" hidden aria-label="Đóng thông tin">×</button></header>
   <p id="guide">Chọn một điểm trên bản đồ để xem địa điểm và tìm đường.</p>
   <details><summary>Phân tích 1708 địa điểm</summary><div>Văn hóa - Lịch sử: 34 (1.99%)</div><progress aria-label="Văn hóa - Lịch sử" style="accent-color:red;width:100%" max="100" value="1.990632318501171"></progress><div>Vui chơi - Giải trí: 31 (1.81%)</div><progress aria-label="Vui chơi - Giải trí" style="accent-color:blue;width:100%" max="100" value="1.8149882903981265"></progress><div>Mua sắm: 1264 (74.00%)</div><progress aria-label="Mua sắm" style="accent-color:green;width:100%" max="100" value="74.00468384074941"></progress><div>Lưu trú - Nghỉ dưỡng: 379 (22.19%)</div><progress aria-label="Lưu trú - Nghỉ dưỡng" style="accent-color:purple;width:100%" max="100" value="22.18969555035129"></progress><p>316/379 cơ sở lưu trú có ít nhất 5 điểm văn hóa hoặc giải trí trong bán kính 1 km đường chim bay. Chọn một cơ sở lưu trú để xem vùng đệm của cơ sở đó.</p></details>
-  <article id="place" hidden>
-    <small id="category"></small>
-    <h2 id="place-name"></h2><p id="address"></p>
-    <p id="nearby-summary" hidden></p>
-    <figure hidden><img id="photo" alt=""><figcaption></figcaption></figure>
-    <fieldset><legend>Từ vị trí của bạn</legend><div id="modes"></div></fieldset>
-    <p id="route-status" role="status"></p>
-    <details id="directions" hidden><summary>Chỉ dẫn từng chặng</summary><ol></ol></details>
-  </article>
+  <div id="origin-actions">
+    <button type="button" id="edit-origin" aria-controls="origin-form" aria-expanded="false">Chọn điểm xuất phát trên bản đồ</button>
+    <button type="button" id="use-gps" hidden>Dùng lại GPS</button>
+    <p id="origin-summary" role="status" hidden></p>
+  </div>
   <form id="origin-form" hidden>
-    <fieldset><legend>Nhập điểm xuất phát</legend>
-      <p id="origin-hint">Nhập tọa độ hoặc chạm vào bản đồ để điền hai ô.</p>
+    <fieldset><legend>Chọn điểm xuất phát</legend>
+      <p id="origin-hint">Chạm vào bản đồ để đặt mốc ngay hoặc nhập tọa độ bên dưới.</p>
       <div class="coordinates">
         <label>Vĩ độ<input id="origin-lat" type="number" step="any" min="-90" max="90" required placeholder="21.0285"></label>
         <label>Kinh độ<input id="origin-lon" type="number" step="any" min="-180" max="180" required placeholder="105.8542"></label>
@@ -233,10 +229,16 @@
       <button type="submit">Dùng vị trí này</button>
     </fieldset>
   </form>
-  <div id="origin-actions" hidden>
-    <button type="button" id="edit-origin">Sửa điểm xuất phát</button>
-    <button type="button" id="use-gps">Dùng lại GPS</button>
-  </div>
+
+  <article id="place" hidden>
+    <small id="category"></small>
+    <h2 id="place-name"></h2><p id="address"></p>
+    <p id="nearby-summary" hidden></p>
+    <figure hidden><img id="photo" alt=""><figcaption></figcaption></figure>
+    <fieldset><legend>Chọn phương tiện</legend><div id="modes"></div></fieldset>
+    <p id="route-status" role="status"></p>
+    <details id="directions" hidden><summary>Chỉ dẫn từng chặng</summary><ol></ol></details>
+  </article>
 </section>
     
             <div class="folium-map" id="map_5505fec2bc61b190cfcd8cc583171201" ></div>
@@ -248,9 +250,9 @@
 const map = map_5505fec2bc61b190cfcd8cc583171201;
 const locateControl = locate_control_5da6089b828c54919484e5348f195943;
 const modes = [
-  { label: "Ô tô", speed: 40, server: "https://router.project-osrm.org" },
-  { label: "Xe đạp", speed: 15, server: "https://routing.openstreetmap.de/routed-bike" },
-  { label: "Đi bộ", speed: 5, server: "https://routing.openstreetmap.de/routed-foot" }
+  {label: "Ô tô", speed: 40, server: "https://router.project-osrm.org"},
+  {label: "Xe đạp", speed: 15, server: "https://routing.openstreetmap.de/routed-bike"},
+  {label: "Đi bộ", speed: 5, server: "https://routing.openstreetmap.de/routed-foot"}
 ];
 const byId = id => document.getElementById(id);
 const panel = byId("place");
@@ -265,19 +267,36 @@ let manualOrigin;
 let selectedMode;
 let originMarker;
 
-function openOriginForm() {
-  originForm.hidden = false;
-  byId("origin-lat").focus();
+const editOrigin = byId("edit-origin");
+const originSummary = byId("origin-summary");
+function setPicking(active) {
+  originForm.hidden = !active;
+  editOrigin.setAttribute("aria-expanded", String(active));
+  editOrigin.textContent = active ? "Hủy chọn" :
+    manualOrigin ? "Đổi điểm xuất phát" : "Chọn điểm xuất phát trên bản đồ";
+  byId("use-gps").hidden = active || !manualOrigin;
+  map.getContainer().style.cursor = active ? "crosshair" : "";
+  if (active) editOrigin.scrollIntoView({block: "nearest"});
 }
 
-locateControl.options.onLocationError = () => {
-  byId("origin-hint").textContent = "GPS chưa xác định được vị trí. Nhập tọa độ hoặc chạm vào bản đồ.";
-  openOriginForm();
-};
+function openOriginForm(message = "") {
+  clearRoute();
+  locateControl.stop();
+  byId("origin-hint").textContent = message +
+    "Chạm vào bản đồ để đặt mốc ngay hoặc nhập tọa độ bên dưới.";
+  setPicking(true);
+}
+
+locateControl.options.onLocationError = error => openOriginForm(locationMessage(error) + " ");
+
+function pickOrigin(lat, lon) {
+  byId("origin-lat").value = lat.toFixed(6);
+  byId("origin-lon").value = lon.toFixed(6);
+  originForm.requestSubmit();
+}
+
 map.on("click", event => {
-  if (originForm.hidden) return;
-  byId("origin-lat").value = event.latlng.lat.toFixed(6);
-  byId("origin-lon").value = event.latlng.wrap().lng.toFixed(6);
+  if (!originForm.hidden) pickOrigin(event.latlng.lat, event.latlng.wrap().lng);
 });
 
 function resumeRoute() {
@@ -286,22 +305,30 @@ function resumeRoute() {
 
 originForm.onsubmit = event => {
   event.preventDefault();
-  manualOrigin = { latitude: byId("origin-lat").valueAsNumber, longitude: byId("origin-lon").valueAsNumber };
+  manualOrigin = {latitude: byId("origin-lat").valueAsNumber, longitude: byId("origin-lon").valueAsNumber};
   const point = [manualOrigin.latitude, manualOrigin.longitude];
   if (originMarker) originMarker.remove();
-  originMarker = L.circleMarker(point, { radius: 7, color: "#fff", fillColor: "#15669c", fillOpacity: 1 })
+  originMarker = L.circleMarker(point, {radius:7, color:"#fff", fillColor:"#15669c", fillOpacity:1})
     .bindTooltip("Điểm xuất phát đã nhập").addTo(map);
-  originForm.hidden = true;
-  byId("origin-actions").hidden = false;
+  originSummary.textContent = "Mốc xuất phát · " + point.map(n => n.toFixed(6)).join(", ");
+  originSummary.hidden = false;
+  setPicking(false);
   if (!selectedMode) map.panTo(point);
   resumeRoute();
 };
-byId("edit-origin").onclick = openOriginForm;
+editOrigin.onclick = () => {
+  if (originForm.hidden) openOriginForm();
+  else {
+    setPicking(false);
+    selectedMode = null;
+  }
+};
 byId("use-gps").onclick = () => {
   manualOrigin = null;
   originMarker?.remove();
-  originForm.hidden = true;
-  byId("origin-actions").hidden = true;
+  originSummary.hidden = true;
+  originForm.reset();
+  setPicking(false);
   if (selectedMode) resumeRoute();
   else locateControl.start();
 };
@@ -320,7 +347,7 @@ function closePlace() {
   lodgingBuffer.clearLayers();
   clearRoute();
   selectedMode = null;
-  originForm.hidden = true;
+  setPicking(false);
   destination = null;
   panel.hidden = true;
   byId("close-place").hidden = true;
@@ -332,6 +359,7 @@ map.on("overlayremove", event => {
 });
 
 function showPlace(name, category, street, lat, lon, photo, credit, sourceUrl, licenseUrl, nearby) {
+  if (!originForm.hidden) return pickOrigin(lat, lon);
   lodgingBuffer.clearLayers();
   const summary = byId("nearby-summary");
   summary.hidden = !nearby;
@@ -346,8 +374,8 @@ function showPlace(name, category, street, lat, lon, photo, credit, sourceUrl, l
   }
   clearRoute();
   selectedMode = null;
-  originForm.hidden = true;
-  destination = { lat, lon, category };
+  setPicking(false);
+  destination = {lat, lon, category};
   panel.hidden = false;
   byId("guide").hidden = true;
   byId("close-place").hidden = false;
@@ -375,25 +403,44 @@ function showPlace(name, category, street, lat, lon, photo, credit, sourceUrl, l
   }
 }
 
-function getPosition() {
-  return new Promise((resolve, reject) => {
-    if (!navigator.geolocation || !window.isSecureContext) {
-      reject(new Error("Hãy mở bản đồ qua HTTPS hoặc localhost để dùng GPS."));
-      return;
-    }
-    navigator.geolocation.getCurrentPosition(resolve, error => reject(new Error(
-      error.code === 1 ? "Hãy cho phép truy cập vị trí trong trình duyệt rồi chọn lại phương tiện."
-        : "Chưa lấy được vị trí. Hãy bật định vị rồi thử lại."
-    )), { enableHighAccuracy: true, timeout: 15000, maximumAge: 30000 });
+function locationMessage(error) {
+  if (!window.isSecureContext) return "Hãy mở bản đồ qua HTTPS hoặc localhost để định vị.";
+  if (!navigator.geolocation) return "Trình duyệt không hỗ trợ định vị.";
+  const reason = {
+    1: "Trình duyệt hoặc hệ thống chặn quyền định vị (mã 1).",
+    2: "Dịch vụ định vị không xác định được vị trí (mã 2).",
+    3: "Đã hết thời gian chờ định vị (mã 3)."
+  }[error.code] || "Không thể định vị.";
+  return error.message ? reason + " " + error.message : reason;
+}
+
+async function getPosition(signal) {
+  if (!window.isSecureContext || !navigator.geolocation) throw new Error();
+  const locate = enableHighAccuracy => new Promise((resolve, reject) => {
+    navigator.geolocation.getCurrentPosition(resolve, reject, {
+      enableHighAccuracy, timeout: enableHighAccuracy ? 15000 : 8000, maximumAge: 30000
+    });
   });
+  try {
+    return await locate(true);
+  } catch (error) {
+    if (signal.aborted || ![2, 3].includes(error.code)) throw error;
+    return locate(false);
+  }
 }
 
 async function findRoute(mode, button) {
+  if (!originForm.hidden) {
+    selectedMode = {mode, button};
+    for (const option of byId("modes").children) option.setAttribute("aria-pressed", String(option === button));
+    byId("origin-hint").scrollIntoView({block: "nearest"});
+    return;
+  }
   clearRoute();
-  selectedMode = { mode, button };
+  selectedMode = {mode, button};
   const controller = new AbortController();
   request = controller;
-  const { signal } = controller;
+  const {signal} = controller;
   const target = destination;
   button.setAttribute("aria-pressed", "true");
   status.textContent = "Đang lấy vị trí của bạn…";
@@ -402,18 +449,17 @@ async function findRoute(mode, button) {
     let coords = manualOrigin;
     if (!coords) {
       try {
-        coords = (await getPosition()).coords;
-      } catch {
+        coords = (await getPosition(signal)).coords;
+      } catch (error) {
         if (signal.aborted) return;
-        status.textContent = "Không lấy được vị trí hiện tại. Hãy chọn điểm xuất phát thủ công.";
-        openOriginForm();
+        openOriginForm(locationMessage(error) + " ");
         return;
       }
     }
     if (signal.aborted) return;
     const origin = [coords.latitude, coords.longitude];
     if (!manualOrigin) {
-      L.circleMarker(origin, { radius: 7, color: "#fff", fillColor: "#15669c", fillOpacity: 1 })
+      L.circleMarker(origin, {radius:7, color:"#fff", fillColor:"#15669c", fillOpacity:1})
         .bindTooltip("Vị trí của bạn").addTo(routeLayer);
     }
     status.textContent = "Đang tìm đường…";
@@ -423,16 +469,16 @@ async function findRoute(mode, button) {
     const coordinates = [coords.longitude, coords.latitude].join(",") + ";" + [target.lon, target.lat].join(",");
     timeout = setTimeout(() => controller.abort("timeout"), 20000);
     const response = await fetch(mode.server + "/route/v1/driving/" + coordinates +
-      "?overview=full&geometries=geojson&steps=true", { signal });
+      "?overview=full&geometries=geojson&steps=true", {signal});
     if (!response.ok && response.status !== 400) throw new Error("Dịch vụ định tuyến đang bận. Hãy thử lại.");
     const data = await response.json();
     const route = data.routes?.[0];
     if (signal.aborted) return;
     if (data.code !== "Ok" || !route) throw new Error("Không tìm được tuyến cho phương tiện này.");
-    const line = L.geoJSON(route.geometry, { style: { color: "#14634a", weight: 5, opacity: 0.88 } }).addTo(routeLayer);
+    const line = L.geoJSON(route.geometry, {style:{color:"#14634a", weight:5, opacity:0.88}}).addTo(routeLayer);
     const km = route.distance / 1000;
     const minutes = Math.ceil(60 * km / mode.speed);
-    status.textContent = mode.label + " · " + km.toLocaleString("vi-VN", { maximumFractionDigits: 2 }) +
+    status.textContent = mode.label + " · " + km.toLocaleString("vi-VN", {maximumFractionDigits:2}) +
       " km · Khoảng " + minutes + " phút (" + mode.speed + " km/h)";
     const directions = byId("directions");
     const turns = {left:"trái", right:"phải", straight:"thẳng", "slight left":"chếch trái",
@@ -452,9 +498,9 @@ async function findRoute(mode, button) {
     directions.hidden = !directions.querySelector("li");
     const card = panel.parentElement;
     const mobile = window.innerWidth <= 520;
-    map.fitBounds(line.getBounds().extend(origin).extend([target.lat, target.lon]), {
-      paddingTopLeft: [mobile ? 20 : card.offsetWidth + 35, 32],
-      paddingBottomRight: [20, mobile ? card.offsetHeight + 36 : 32], maxZoom: 17
+    map.fitBounds(line.getBounds().extend(origin).extend([target.lat,target.lon]), {
+      paddingTopLeft:[mobile ? 20 : card.offsetWidth + 35, 32],
+      paddingBottomRight:[20, mobile ? card.offsetHeight + 36 : 32], maxZoom:17
     });
   } catch (error) {
     if (request !== controller || (signal.aborted && signal.reason !== "timeout")) return;

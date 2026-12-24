@@ -76,7 +76,9 @@ Chọn địa điểm, nhấn **Ô tô**, **Xe đạp** hoặc **Đi bộ** rồ
 
 Ô tô dùng `router.project-osrm.org`. Xe đạp và đi bộ dùng hai cấu hình OSRM tại `routing.openstreetmap.de/routed-bike` và `routing.openstreetmap.de/routed-foot`. [Cấu hình dịch vụ](https://routing.openstreetmap.de/about.html).
 
-Nếu GPS không lấy được vị trí (kể cả khi bạn từ chối cấp quyền), bản đồ mở mục **Nhập điểm xuất phát**. Điền vĩ độ và kinh độ hoặc nhấn vào bản đồ để điền tọa độ, rồi chọn **Dùng vị trí này**. Nếu đã chọn phương tiện, tuyến đường sẽ tự cập nhật. Điểm xuất phát này dùng được cho các tuyến tiếp theo trong lần mở bản đồ hiện tại. Chọn **Sửa điểm xuất phát** để đổi tọa độ hoặc **Dùng lại GPS** để định vị lại.
+Để bỏ qua GPS, nhấn **Chọn điểm xuất phát trên bản đồ** rồi chạm vào nền bản đồ hoặc một biểu tượng địa điểm. Bản đồ đặt mốc màu xanh và hiển thị vĩ độ, kinh độ. Bạn cũng có thể nhập tọa độ rồi nhấn **Dùng vị trí này**. Chọn điểm đến và phương tiện để tìm đường.
+
+Khi GPS thất bại, bản đồ tự mở chế độ chọn mốc. Nếu đã chọn phương tiện, bản đồ tìm đường ngay sau khi bạn đặt mốc. Mốc được giữ cho các tuyến tiếp theo trong lần mở bản đồ hiện tại. Chọn **Đổi điểm xuất phát** để đặt mốc khác hoặc **Dùng lại GPS** để định vị lại.
 
 Thời gian ước tính theo `t = d/v`. Khoảng cách `d` là chiều dài tuyến OSRM tính bằng km. Vận tốc giả định là 40 km/h cho ô tô, 15 km/h cho xe đạp và 5 km/h cho đi bộ. Bản đồ đổi giờ sang phút rồi làm tròn lên. Ước tính chưa tính tình trạng giao thông.
 

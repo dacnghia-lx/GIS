@@ -16,19 +16,36 @@ let manualOrigin;
 let selectedMode;
 let originMarker;
 
-function openOriginForm() {
-  originForm.hidden = false;
-  byId("origin-lat").focus();
+const editOrigin = byId("edit-origin");
+const originSummary = byId("origin-summary");
+function setPicking(active) {
+  originForm.hidden = !active;
+  editOrigin.setAttribute("aria-expanded", String(active));
+  editOrigin.textContent = active ? "Hủy chọn" :
+    manualOrigin ? "Đổi điểm xuất phát" : "Chọn điểm xuất phát trên bản đồ";
+  byId("use-gps").hidden = active || !manualOrigin;
+  map.getContainer().style.cursor = active ? "crosshair" : "";
+  if (active) editOrigin.scrollIntoView({block: "nearest"});
 }
 
-locateControl.options.onLocationError = () => {
-  byId("origin-hint").textContent = "GPS chưa xác định được vị trí. Nhập tọa độ hoặc chạm vào bản đồ.";
-  openOriginForm();
-};
+function openOriginForm(message = "") {
+  clearRoute();
+  locateControl.stop();
+  byId("origin-hint").textContent = message +
+    "Chạm vào bản đồ để đặt mốc ngay hoặc nhập tọa độ bên dưới.";
+  setPicking(true);
+}
+
+locateControl.options.onLocationError = error => openOriginForm(locationMessage(error) + " ");
+
+function pickOrigin(lat, lon) {
+  byId("origin-lat").value = lat.toFixed(6);
+  byId("origin-lon").value = lon.toFixed(6);
+  originForm.requestSubmit();
+}
+
 map.on("click", event => {
-  if (originForm.hidden) return;
-  byId("origin-lat").value = event.latlng.lat.toFixed(6);
-  byId("origin-lon").value = event.latlng.wrap().lng.toFixed(6);
+  if (!originForm.hidden) pickOrigin(event.latlng.lat, event.latlng.wrap().lng);
 });
 
 function resumeRoute() {
@@ -42,17 +59,25 @@ originForm.onsubmit = event => {
   if (originMarker) originMarker.remove();
   originMarker = L.circleMarker(point, {radius:7, color:"#fff", fillColor:"#15669c", fillOpacity:1})
     .bindTooltip("Điểm xuất phát đã nhập").addTo(map);
-  originForm.hidden = true;
-  byId("origin-actions").hidden = false;
+  originSummary.textContent = "Mốc xuất phát · " + point.map(n => n.toFixed(6)).join(", ");
+  originSummary.hidden = false;
+  setPicking(false);
   if (!selectedMode) map.panTo(point);
   resumeRoute();
 };
-byId("edit-origin").onclick = openOriginForm;
+editOrigin.onclick = () => {
+  if (originForm.hidden) openOriginForm();
+  else {
+    setPicking(false);
+    selectedMode = null;
+  }
+};
 byId("use-gps").onclick = () => {
   manualOrigin = null;
   originMarker?.remove();
-  originForm.hidden = true;
-  byId("origin-actions").hidden = true;
+  originSummary.hidden = true;
+  originForm.reset();
+  setPicking(false);
   if (selectedMode) resumeRoute();
   else locateControl.start();
 };
@@ -71,7 +96,7 @@ function closePlace() {
   lodgingBuffer.clearLayers();
   clearRoute();
   selectedMode = null;
-  originForm.hidden = true;
+  setPicking(false);
   destination = null;
   panel.hidden = true;
   byId("close-place").hidden = true;
@@ -83,6 +108,7 @@ map.on("overlayremove", event => {
 });
 
 function showPlace(name, category, street, lat, lon, photo, credit, sourceUrl, licenseUrl, nearby) {
+  if (!originForm.hidden) return pickOrigin(lat, lon);
   lodgingBuffer.clearLayers();
   const summary = byId("nearby-summary");
   summary.hidden = !nearby;
@@ -97,7 +123,7 @@ function showPlace(name, category, street, lat, lon, photo, credit, sourceUrl, l
   }
   clearRoute();
   selectedMode = null;
-  originForm.hidden = true;
+  setPicking(false);
   destination = {lat, lon, category};
   panel.hidden = false;
   byId("guide").hidden = true;
@@ -126,20 +152,39 @@ function showPlace(name, category, street, lat, lon, photo, credit, sourceUrl, l
   }
 }
 
-function getPosition() {
-  return new Promise((resolve, reject) => {
-    if (!navigator.geolocation || !window.isSecureContext) {
-      reject(new Error("Hãy mở bản đồ qua HTTPS hoặc localhost để dùng GPS."));
-      return;
-    }
-    navigator.geolocation.getCurrentPosition(resolve, error => reject(new Error(
-      error.code === 1 ? "Hãy cho phép truy cập vị trí trong trình duyệt rồi chọn lại phương tiện."
-                       : "Chưa lấy được vị trí. Hãy bật định vị rồi thử lại."
-    )), {enableHighAccuracy: true, timeout: 15000, maximumAge: 30000});
+function locationMessage(error) {
+  if (!window.isSecureContext) return "Hãy mở bản đồ qua HTTPS hoặc localhost để định vị.";
+  if (!navigator.geolocation) return "Trình duyệt không hỗ trợ định vị.";
+  const reason = {
+    1: "Trình duyệt hoặc hệ thống chặn quyền định vị (mã 1).",
+    2: "Dịch vụ định vị không xác định được vị trí (mã 2).",
+    3: "Đã hết thời gian chờ định vị (mã 3)."
+  }[error.code] || "Không thể định vị.";
+  return error.message ? reason + " " + error.message : reason;
+}
+
+async function getPosition(signal) {
+  if (!window.isSecureContext || !navigator.geolocation) throw new Error();
+  const locate = enableHighAccuracy => new Promise((resolve, reject) => {
+    navigator.geolocation.getCurrentPosition(resolve, reject, {
+      enableHighAccuracy, timeout: enableHighAccuracy ? 15000 : 8000, maximumAge: 30000
+    });
   });
+  try {
+    return await locate(true);
+  } catch (error) {
+    if (signal.aborted || ![2, 3].includes(error.code)) throw error;
+    return locate(false);
+  }
 }
 
 async function findRoute(mode, button) {
+  if (!originForm.hidden) {
+    selectedMode = {mode, button};
+    for (const option of byId("modes").children) option.setAttribute("aria-pressed", String(option === button));
+    byId("origin-hint").scrollIntoView({block: "nearest"});
+    return;
+  }
   clearRoute();
   selectedMode = {mode, button};
   const controller = new AbortController();
@@ -153,11 +198,10 @@ async function findRoute(mode, button) {
     let coords = manualOrigin;
     if (!coords) {
       try {
-        coords = (await getPosition()).coords;
-      } catch {
+        coords = (await getPosition(signal)).coords;
+      } catch (error) {
         if (signal.aborted) return;
-        status.textContent = "Không lấy được vị trí hiện tại. Hãy chọn điểm xuất phát thủ công.";
-        openOriginForm();
+        openOriginForm(locationMessage(error) + " ");
         return;
       }
     }

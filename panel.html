@@ -2,18 +2,14 @@
   <header><strong>Du lịch Hà Nội</strong><button id="close-place" hidden aria-label="Đóng thông tin">×</button></header>
   <p id="guide">Chọn một điểm trên bản đồ để xem địa điểm và tìm đường.</p>
   <!-- analysis -->
-  <article id="place" hidden>
-    <small id="category"></small>
-    <h2 id="place-name"></h2><p id="address"></p>
-    <p id="nearby-summary" hidden></p>
-    <figure hidden><img id="photo" alt=""><figcaption></figcaption></figure>
-    <fieldset><legend>Từ vị trí của bạn</legend><div id="modes"></div></fieldset>
-    <p id="route-status" role="status"></p>
-    <details id="directions" hidden><summary>Chỉ dẫn từng chặng</summary><ol></ol></details>
-  </article>
+  <div id="origin-actions">
+    <button type="button" id="edit-origin" aria-controls="origin-form" aria-expanded="false">Chọn điểm xuất phát trên bản đồ</button>
+    <button type="button" id="use-gps" hidden>Dùng lại GPS</button>
+    <p id="origin-summary" role="status" hidden></p>
+  </div>
   <form id="origin-form" hidden>
-    <fieldset><legend>Nhập điểm xuất phát</legend>
-      <p id="origin-hint">Nhập tọa độ hoặc chạm vào bản đồ để điền hai ô.</p>
+    <fieldset><legend>Chọn điểm xuất phát</legend>
+      <p id="origin-hint">Chạm vào bản đồ để đặt mốc ngay hoặc nhập tọa độ bên dưới.</p>
       <div class="coordinates">
         <label>Vĩ độ<input id="origin-lat" type="number" step="any" min="-90" max="90" required placeholder="21.0285"></label>
         <label>Kinh độ<input id="origin-lon" type="number" step="any" min="-180" max="180" required placeholder="105.8542"></label>
@@ -21,8 +17,14 @@
       <button type="submit">Dùng vị trí này</button>
     </fieldset>
   </form>
-  <div id="origin-actions" hidden>
-    <button type="button" id="edit-origin">Sửa điểm xuất phát</button>
-    <button type="button" id="use-gps">Dùng lại GPS</button>
-  </div>
+
+  <article id="place" hidden>
+    <small id="category"></small>
+    <h2 id="place-name"></h2><p id="address"></p>
+    <p id="nearby-summary" hidden></p>
+    <figure hidden><img id="photo" alt=""><figcaption></figcaption></figure>
+    <fieldset><legend>Chọn phương tiện</legend><div id="modes"></div></fieldset>
+    <p id="route-status" role="status"></p>
+    <details id="directions" hidden><summary>Chỉ dẫn từng chặng</summary><ol></ol></details>
+  </article>
 </section>
