@@ -10,7 +10,7 @@ Python tính sẵn các thống kê GIS khi chạy `main.py`. Khi người dùng
 flowchart TD
     subgraph build["Tạo bản đồ bằng Python"]
         run["Chạy main.py"] --> input["Đọc GeoJSON đầu vào"]
-        extra["Địa danh bổ sung"] -->|Chỉ với dữ liệu mặc định| input
+        extra["Địa danh bổ sung và điểm đại diện của các vùng"] -->|Chỉ với dữ liệu mặc định| input
         input --> groups["Lọc điểm Hà Nội, bỏ trùng và phân thành 4 nhóm"]
         groups --> nearby["Đếm điểm văn hóa và giải trí trong bán kính 1 km quanh từng cơ sở lưu trú"]
         nearby --> csv["Xuất CSV kết quả theo cơ sở lưu trú"]
@@ -35,22 +35,31 @@ flowchart TD
 
 ## Bản đồ từ dữ liệu HOT
 
-Mở [hanoi_tourism_with_images.html](./hanoi_tourism_with_images.html) để xem 1.708 địa điểm. Bốn lớp gồm Văn hóa - Lịch sử (34), Vui chơi - Giải trí (31), Mua sắm (1.264) và Lưu trú - Nghỉ dưỡng (379). Trình duyệt cần Internet để tải bản đồ nền, thư viện giao diện và tuyến đường.
+Mở [hanoi_tourism_with_images.html](./hanoi_tourism_with_images.html) để xem 541 địa điểm. Bốn lớp gồm Văn hóa - Lịch sử (77), Vui chơi - Giải trí (61), Mua sắm (74) và Lưu trú - Nghỉ dưỡng (329). Trình duyệt cần Internet để tải bản đồ nền, thư viện giao diện và tuyến đường.
 
-[Bản GeoPackage toàn quốc](https://github.com/dacnghia-lx/GIS/raw/3729c317c61359491dad223d4e72799116e08699/data/hotosm_vnm_points_of_interest_osm_gpkg.zip) dùng dữ liệu OpenStreetMap ngày 01/12/2026, do HOT xuất ngày 03/12/2026. Trong 138.468 đối tượng có 94.794 đối tượng dạng điểm. [Tệp GeoJSON Hà Nội](./data/hanoi_poi.geojson) giữ 3.171 điểm có `addr_city` chứa đúng chuỗi `Hà Nội`. Trong số đó, 1.469 điểm nằm ngoài bốn nhóm nên chỉ có trong GeoJSON. Điểm thiếu tên thành phố hoặc ghi theo cách khác có thể bị bỏ sót.
+[Bản GeoPackage toàn quốc](https://github.com/dacnghia-lx/GIS/raw/3729c317c61359491dad223d4e72799116e08699/data/hotosm_vnm_points_of_interest_osm_gpkg.zip) dùng dữ liệu OpenStreetMap ngày 01/12/2026, do HOT xuất ngày 03/12/2026. Trong 138.468 đối tượng có 94.794 đối tượng dạng điểm. [Tệp GeoJSON Hà Nội](./data/hanoi_poi.geojson) giữ 3.171 điểm có `addr_city` chứa đúng chuỗi `Hà Nội`. Điểm thiếu tên thành phố hoặc ghi theo cách khác có thể bị bỏ sót.
 
 Dữ liệu © OpenStreetMap contributors, giấy phép [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Bộ POI Việt Nam của HOT trên HDX](https://data.humdata.org/dataset/hotosm_vnm_points_of_interest).
 
 ## Rà soát dữ liệu và kết quả GIS
 
-Bộ HOT ban đầu có 3.171 điểm, mã OSM khác nhau. Chương trình bỏ hình học thiếu hoặc không hợp lệ, loại bản ghi trùng mã hoặc trùng tên, tọa độ và nhãn. Các điểm cùng tên ở vị trí khác nhau vẫn được giữ. Sau phân loại có 1.702 điểm HOT gốc và 6 địa danh bổ sung. Đây là tập POI thu thập được, chưa đại diện cho toàn bộ địa điểm hay lượng khách du lịch Hà Nội.
+Bản đồ gồm **410 điểm từ lớp điểm HOT, 6 địa danh bổ sung và 125 điểm đại diện lấy từ các vùng HOT**. Chương trình kiểm tra hình học, bỏ trùng theo mã hoặc tổ hợp tên, tọa độ và nhãn. Bộ mặc định chỉ hiển thị nơi có tên. Danh sách `EXCLUDED` trong [places.py](./places.py) ghi các mã bị loại khi rà soát, gồm nhãn không khớp tên, chỗ ở khó xác định và một số địa điểm có nhiều bản ghi gần nhau. Việc gộp theo tên và vị trí là nhận định trên bản dữ liệu này, chưa xác minh tại thực địa.
+
+[extract_areas.py](./extract_areas.py) lấy Polygon và MultiPolygon hợp lệ, có tên và mã hành chính Hà Nội `VN101` từ GeoPackage trên. Chương trình chọn bảo tàng, phòng tranh, nhà hát, rạp phim, khu vui chơi, các địa danh chọn theo tên và các vùng mua sắm cần xét. Hàm `representative_point()` lấy một điểm trong mỗi vùng. [Lớp trích xuất](./data/hanoi_areas.geojson) lưu 260 ứng viên kèm mã và liên kết OSM. Sau khi lọc còn 48 điểm văn hóa, 34 điểm giải trí và 43 điểm mua sắm từ lớp này. Không bổ sung vùng lưu trú trong đợt rà soát này.
+
+Để tạo lại lớp vùng, giải nén đúng bản GeoPackage đã liên kết, sau đó chạy hai lệnh sau trong môi trường đã cài thư viện. Nếu chỉ tạo lại bản đồ, dùng lớp GeoJSON có sẵn và bỏ qua lệnh đầu.
+
+```bash
+python extract_areas.py points_of_interest.gpkg
+python main.py
+```
 
 [Tệp địa danh bổ sung](./data/hanoi_landmarks.geojson) ghi mã và nguồn từng điểm. Bảo tàng Dân tộc học, Lăng Chủ tịch Hồ Chí Minh, Nhà hát Lớn và Công viên Thủ Lệ dùng điểm nằm bên trong vùng tương ứng của bản HOT toàn quốc. Văn Miếu dùng tọa độ Wikidata và Hồ Hoàn Kiếm dùng tọa độ địa danh công bố trên Wikipedia. Đây là vị trí đại diện, có thể khác cổng vào. Chỉ bộ dữ liệu mặc định được ghép sáu địa danh này.
 
-- Mở **Phân tích 1708 địa điểm** để xem tỷ lệ trên tổng số POI đã phân nhóm. Mỗi điểm thuộc đúng một nhóm. Khi nhãn chồng lấn, ưu tiên văn hóa, lưu trú, giải trí rồi mua sắm.
-- Bật **Mật độ địa điểm** để xem heatmap của toàn bộ POI đã phân nhóm. Mỗi điểm có trọng số bằng nhau. Có thể tắt các lớp marker để nhìn rõ mật độ. Mật độ mua sắm ảnh hưởng lớn tới kết quả do nhóm này chiếm 74,00%.
+- Mở **Phân tích 541 địa điểm** để xem tỷ lệ trên tổng số POI đã phân nhóm. Mỗi điểm thuộc đúng một nhóm. Khi nhãn chồng lấn, ưu tiên văn hóa, lưu trú, giải trí rồi mua sắm. Riêng chợ đã chọn có nhãn điểm tham quan được tính vào mua sắm.
+- Bật **Mật độ địa điểm** để xem heatmap của toàn bộ POI đã phân nhóm. Mỗi điểm có trọng số bằng nhau. Có thể tắt các lớp marker để nhìn rõ mật độ. Lưu trú chiếm 60,81% nên ảnh hưởng lớn đến lớp nhiệt. Màu đậm phản ánh mật độ điểm đã chọn, không đo lượt khách.
 - Chọn một biểu tượng giường màu tím để xem vòng vàng bán kính 1 km quanh cơ sở lưu trú đó. Bảng địa điểm cho biết số điểm văn hóa và giải trí trong vòng. Chọn cơ sở khác để chuyển vòng vàng, hoặc đóng bảng để ẩn vòng. Phép đếm dùng khoảng cách đường chim bay ≤ 1.000 m trong UTM 48N (EPSG:32648), gồm cả điểm ở biên.
-- [CSV kết quả](./hanoi_tourism_with_images_buffer_1km.csv) có một dòng cho mỗi cơ sở lưu trú, gồm mã, tên, tọa độ và số điểm từng nhóm. Có 316/379 cơ sở đạt ít nhất 5 điểm (83,38%) và 21 cơ sở có 0 điểm. Mẫu số gồm toàn bộ cơ sở lưu trú đã phân nhóm, không giới hạn quận trung tâm. Khi đổi `--output`, CSV được ghi cạnh HTML với hậu tố `_buffer_1km.csv`.
+- [CSV kết quả](./hanoi_tourism_with_images_buffer_1km.csv) có một dòng cho mỗi cơ sở lưu trú, gồm mã, tên, tọa độ và số điểm từng nhóm. Có 302/329 cơ sở đạt ít nhất 5 điểm (91,79%) và 11 cơ sở có 0 điểm. Mẫu số gồm toàn bộ cơ sở lưu trú đã phân nhóm, không giới hạn quận trung tâm. Khi đổi `--output`, CSV được ghi cạnh HTML với hậu tố `_buffer_1km.csv`.
 
 ## Tạo lại bản đồ trên Windows
 
@@ -109,10 +118,12 @@ Nếu bản đồ có nền nhưng thiếu điểm, kiểm tra hình học là `
 | --- | --- |
 | Văn hóa - Lịch sử | Bảo tàng, phòng trưng bày, tác phẩm nghệ thuật, di sản, tượng đài, đền, nơi thờ tự và trung tâm nghệ thuật |
 | Vui chơi - Giải trí | Điểm tham quan, công viên, vườn thú, thủy cung, điểm dã ngoại, rạp phim, nhà hát, câu lạc bộ đêm, karaoke và casino |
-| Mua sắm | Cửa hàng có nhãn khác rỗng, `no`, `vacant`; hoặc chợ có nhãn `amenity=marketplace` |
-| Lưu trú - Nghỉ dưỡng | Khách sạn, nhà khách, hostel, resort, căn hộ du lịch, motel và chalet |
+| Mua sắm | Trung tâm thương mại, siêu thị và chợ chọn theo nhãn và tên, quà tặng, thủ công, một số cửa hàng ô mai và lụa |
+| Lưu trú - Nghỉ dưỡng | Khách sạn, nhà khách, hostel, resort, motel, chalet và căn hộ có tên ghi homestay hoặc serviced apartment |
 
-Danh sách giá trị OSM cụ thể nằm trong [places.py](./places.py).
+Xem `shopping_mask` và `MARKETS` trong [places.py](./places.py). Ví dụ, bản đồ giữ Vincom Mega Mall Royal City, Chợ Đồng Xuân và một số điểm bán đặc sản. Cửa hàng tiện lợi, tiệm tóc, tiệm sửa xe và cửa hàng quần áo thông thường không tự động được tính. Một số siêu thị nằm trong trung tâm thương mại đã có trên bản đồ được gộp theo địa điểm. Dữ liệu không có diện tích bán lẻ đồng nhất nên các tiêu chí này phản ánh phạm vi đề tài, không chứng minh quy mô hay mức độ nổi tiếng.
+
+Khi dùng đầu vào khác, chương trình vẫn áp dụng điều kiện phân nhóm theo nhãn và tên. Hai lớp bổ sung, danh sách loại theo mã và yêu cầu mọi điểm phải có tên chỉ áp dụng cho dữ liệu mặc định. Một số điểm có thể bị bỏ sót do cách ghi địa chỉ, tên hoặc phạm vi tuyển chọn. Không suy rộng các tỷ lệ trên cho toàn bộ Hà Nội.
 
 ### Thêm ảnh tùy chọn
 

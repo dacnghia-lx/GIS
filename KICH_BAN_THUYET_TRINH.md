@@ -13,7 +13,7 @@
    ```
 
 2. Mở [bản đồ trên localhost](http://127.0.0.1:8000/hanoi_tourism_with_images.html). Nhấn **Ctrl + Shift + R** nếu chưa thấy nút **Chọn điểm xuất phát trên bản đồ**. Tệp HTML đã có sẵn, nên không cần chạy lại `main.py` để demo.
-3. Mở sẵn [dữ liệu Grand Plaza](data/hanoi_poi.geojson#L182), [luồng xử lý Python](main.py#L18), [phép tính vùng đệm](spatial_analysis.py#L6), [kết quả CSV](hanoi_tourism_with_images_buffer_1km.csv#L6) và [đoạn gọi OSRM](ui.js#L218). Trong trình soạn thảo, dùng **Ctrl + G** để đến số dòng nếu liên kết chỉ mở đầu tệp.
+3. Mở sẵn [dữ liệu Grand Plaza](data/hanoi_poi.geojson#L182), [luồng xử lý Python](main.py#L18), [phép tính vùng đệm](spatial_analysis.py#L6), [kết quả CSV](hanoi_tourism_with_images_buffer_1km.csv#L5) và [đoạn gọi OSRM](ui.js#L218). Trong trình soạn thảo, dùng **Ctrl + G** để đến số dòng nếu liên kết chỉ mở đầu tệp.
 4. Thử trước phần 4 và 5. Lưu ảnh màn hình vòng vàng và tuyến đi bộ nếu có kết quả. Bản đồ nền, thư viện giao diện và dịch vụ tìm đường cần Internet. Tải lại trang để bắt đầu bài nói từ bản đồ tổng thể.
 
 | Mốc dùng khi demo | Vĩ độ | Kinh độ | Dòng trong GeoJSON |
@@ -40,7 +40,11 @@
 >
 > Thầy có thể thấy trong bản ghi này, thuộc tính tourism có giá trị hotel nên chương trình xếp Grand Plaza vào nhóm lưu trú. Phần geometry cho biết vị trí của khách sạn. Trong GeoJSON, kinh độ đứng trước vĩ độ.
 >
-> Em dùng GeoPandas để đọc dữ liệu, kiểm tra hình học, loại bản ghi trùng và phân nhóm theo nhãn. Có 1.702 điểm gốc phù hợp với bốn nhóm nghiên cứu. Sau khi bổ sung sáu địa danh, bản đồ có 1.708 điểm.
+> Em dùng GeoPandas để đọc dữ liệu, kiểm tra hình học, loại bản ghi trùng và phân nhóm theo nhãn. Em giữ 410 điểm gốc và bổ sung sáu địa danh. Nhiều bảo tàng, nhà hát và chợ được lưu dưới dạng vùng. Em lấy một điểm đại diện bên trong từng vùng được chọn, qua đó bổ sung 125 điểm. Bản đồ cuối cùng có 541 địa điểm.
+
+*Mở [điều kiện mua sắm](places.py) và [một ví dụ điểm đại diện](data/hanoi_areas.geojson#L118).*
+
+> Trước đây, chỉ cần có nhãn cửa hàng là cả tiệm tóc và tiệm sửa xe cũng có thể vào nhóm mua sắm. Em đã đối chiếu nhãn với tên để chọn trung tâm thương mại, một số chợ và siêu thị, cùng các điểm bán quà lưu niệm và đặc sản. Em cũng rà soát nơi lưu trú không tên, tên không khớp dịch vụ và các bản ghi nghi trùng. Đây là cách chọn theo mục tiêu du lịch. Dữ liệu không đủ để phân hạng cửa hàng theo diện tích.
 
 *Chuyển sang [main.py, dòng 18 đến 22](main.py#L18). Chỉ lần lượt vào `read_groups`, `nearby_counts`, `build_map` và `to_csv`.*
 
@@ -50,13 +54,13 @@
 
 ## 3. Phân lớp và quan sát mật độ · 2:00 đến 3:00
 
-*Mở **Phân tích 1708 địa điểm**. Tắt rồi bật lớp **Mua sắm**. Nhấn một cụm có số để phóng to.*
+*Mở **Phân tích 541 địa điểm**. Tắt rồi bật lớp **Mua sắm**. Nhấn một cụm có số để phóng to.*
 
-> Hệ thống có 34 điểm văn hóa, 31 điểm giải trí, 1.264 điểm mua sắm và 379 cơ sở lưu trú. Em chia thành bốn lớp để người dùng chỉ hiện nhóm mình cần. Khi nhiều biểu tượng nằm gần nhau trên màn hình, MarkerCluster gom chúng lại. Phóng to bản đồ sẽ giúp mình chọn từng điểm.
+> Hệ thống có 77 điểm văn hóa, 61 điểm giải trí, 74 điểm mua sắm và 329 cơ sở lưu trú. Em chia thành bốn lớp để người dùng chỉ hiện nhóm mình cần. Khi nhiều biểu tượng nằm gần nhau trên màn hình, MarkerCluster gom chúng lại. Phóng to bản đồ sẽ giúp mình chọn từng điểm.
 
 *Bật **Mật độ địa điểm**. Tắt các lớp biểu tượng để nhìn rõ màu. Sau đó tắt lớp mật độ, bật lại **Lưu trú - Nghỉ dưỡng** và **Vui chơi - Giải trí**. Thu gọn bảng phân tích.*
 
-> Lớp nhiệt tổng hợp cả 1.708 điểm với trọng số bằng nhau. Tắt các biểu tượng chỉ giúp nhìn lớp nhiệt rõ hơn, dữ liệu tính mật độ vẫn giữ nguyên. Vì gần 74% số điểm là cửa hàng, vùng màu đậm có thể phản ánh sự tập trung của hoạt động mua sắm. Em chưa có số liệu lượt khách để kết luận nơi đó đông khách du lịch nhất.
+> Lớp nhiệt tổng hợp cả 541 điểm với trọng số bằng nhau. Tắt các biểu tượng chỉ giúp nhìn lớp nhiệt rõ hơn, dữ liệu tính mật độ vẫn giữ nguyên. Cơ sở lưu trú chiếm khoảng 61% số điểm nên ảnh hưởng nhiều đến lớp nhiệt. Em chưa có số liệu lượt khách để kết luận nơi đó đông khách du lịch nhất.
 
 ## 4. Demo vùng đệm quanh Grand Plaza · 3:00 đến 5:10
 
@@ -66,9 +70,9 @@
 2. Phóng to quanh chấm xanh. Nếu thấy cụm có số, nhấn cụm để tách điểm. Nhấn **biểu tượng giường màu tím** tại chấm xanh. Kiểm tra tên **Khách sạn Grand Plaza Hanoi**. Nếu biểu tượng bị che, phóng to thêm hoặc nhấn phần đầu ghim tím.
 3. Chỉ vào vòng vàng và dòng thống kê. Chưa nhấn nút phương tiện khi mốc xuất phát và khách sạn đang trùng nhau.
 
-> Em đã đặt mốc tại Grand Plaza. Khi em chọn biểu tượng khách sạn, bản đồ hiện vòng tròn màu vàng bán kính 1 km. Trong bộ dữ liệu này, khách sạn có 0 điểm văn hóa và 2 điểm giải trí trong vòng đó.
+> Em đã đặt mốc tại Grand Plaza. Khi em chọn biểu tượng khách sạn, bản đồ hiện vòng tròn màu vàng bán kính 1 km. Trong bộ dữ liệu này, khách sạn có 0 điểm văn hóa và 3 điểm giải trí trong vòng đó.
 >
-> Đối chiếu tọa độ với dữ liệu gốc, hai điểm giải trí là rạp CGV và Lotte Cinema Thăng Long. Khoảng cách thẳng xấp xỉ lần lượt là 180 mét và 401 mét. Cửa hàng dù nằm trong vòng cũng không được cộng vào hai nhóm này.
+> Đối chiếu tọa độ với dữ liệu gốc, ba điểm giải trí gồm rạp CGV cách khoảng 180 mét, Lotte Cinema Thăng Long cách 401 mét và Nhà hát Tuổi Trẻ 2 cách 615 mét đường chim bay. Như vậy có hai rạp phim trong ba điểm giải trí. Cửa hàng dù nằm trong vòng cũng không được cộng vào hai nhóm này.
 
 ### Giải thích phép tính và chứng minh bằng CSV
 
@@ -83,11 +87,11 @@ pairs = rows.to_crs(32648).sindex.query(metric.geometry, predicate="dwithin", di
 >
 > Với mỗi cơ sở lưu trú, em cần tìm những điểm cách nó tối đa 1.000 mét. Chỉ mục không gian giúp thu hẹp số điểm cần xét. Điều kiện dwithin giữ các cặp thỏa mãn khoảng cách, kể cả điểm đúng trên biên. Em đếm riêng từng nhóm và giữ cả những khách sạn có kết quả bằng 0.
 >
-> Vì mục tiêu là đếm điểm, em có thể truy vấn khoảng cách trực tiếp mà không cần lưu 379 đa giác vùng đệm. Khi người dùng nhấn vào khách sạn, Leaflet vẽ vòng tròn và hiển thị số liệu Python đã tính sẵn.
+> Vì mục tiêu là đếm điểm, em có thể truy vấn khoảng cách trực tiếp mà không cần lưu 329 đa giác vùng đệm. Khi người dùng nhấn vào khách sạn, Leaflet vẽ vòng tròn và hiển thị số liệu Python đã tính sẵn.
 
-*Mở [CSV dòng 6](hanoi_tourism_with_images_buffer_1km.csv#L6). Chỉ ba cột cuối `culture = 0`, `leisure = 2`, `total = 2`. Nếu cần, mở [đoạn gắn số liệu](map_builder.py#L44) và [đoạn vẽ vòng](ui.js#L115).*
+*Mở [CSV dòng 5](hanoi_tourism_with_images_buffer_1km.csv#L5). Chỉ ba cột cuối `culture = 0`, `leisure = 3`, `total = 3`. Nếu cần, mở [đoạn gắn số liệu](map_builder.py#L44) và [đoạn vẽ vòng](ui.js#L115).*
 
-> Dòng Grand Plaza trong CSV khớp với kết quả trên màn hình. Tính trên cả 379 cơ sở lưu trú, có 316 cơ sở đạt ít nhất 5 điểm văn hóa hoặc giải trí trong bán kính 1 km, tương đương 83,38%. Có 21 cơ sở không có điểm nào thuộc hai nhóm này. Đây là kết quả trong phạm vi dữ liệu đã thu thập.
+> Dòng Grand Plaza trong CSV khớp với kết quả trên màn hình. Tính trên cả 329 cơ sở lưu trú, có 302 cơ sở đạt ít nhất 5 điểm văn hóa hoặc giải trí trong bán kính 1 km, tương đương 91,79%. Có 11 cơ sở không có điểm nào thuộc hai nhóm này. Đây là kết quả trong phạm vi dữ liệu đã thu thập.
 
 ## 5. Demo tìm đường từ khách sạn đến rạp · 5:10 đến 7:10
 
@@ -115,7 +119,7 @@ pairs = rows.to_crs(32648).sindex.query(metric.geometry, predicate="dwithin", di
 
 > Quay lại tình huống đầu bài, khách ở Grand Plaza có hai rạp phim trong bán kính 1 km theo dữ liệu của em. Phân tích vùng đệm giúp sàng lọc những nơi ở gần. Dịch vụ định tuyến giúp người dùng quyết định đi đến một địa điểm cụ thể bằng cách nào.
 >
-> Một hạn chế là em lọc Hà Nội theo trường địa chỉ nên có thể bỏ sót những điểm thiếu tên thành phố. Em muốn cải thiện bằng cách kiểm tra vị trí theo ranh giới hành chính. Bước tiếp theo là phân tích vùng có thể đi bộ tới trong 15 phút để đánh giá khả năng tiếp cận theo mạng đường.
+> Một hạn chế là lớp điểm gốc lọc Hà Nội theo trường địa chỉ nên có thể bỏ sót những điểm thiếu tên thành phố. Em muốn cải thiện bằng cách kiểm tra vị trí theo ranh giới hành chính. Bước tiếp theo là phân tích vùng có thể đi bộ tới trong 15 phút để đánh giá khả năng tiếp cận theo mạng đường.
 >
 > Em xin kết thúc phần trình bày. Em cảm ơn thầy và xin nhận câu hỏi của thầy.
 

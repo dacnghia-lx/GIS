@@ -1,0 +1,5725 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "relation/11534793",
+        "name": "Vincom Center Bà Triệu",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Phố Bà Triệu",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/relation/11534793"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8494705170985,
+          21.011189199999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "relation/11623141",
+        "name": "Chợ Hôm",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Huế",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/relation/11623141"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85197383858865,
+          21.0171663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "relation/16109340",
+        "name": "Làng Văn hóa - Du lịch các Dân tộc Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "theme_park",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/relation/16109340"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.46268166148069,
+          21.04159645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "relation/16437918",
+        "name": "Trung tâm thương mại dịch vụ Nghĩa Đô",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/relation/16437918"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79490478040432,
+          21.04480635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "relation/17077150",
+        "name": "The Loop",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Xuân Thủy",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/relation/17077150"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78289396943094,
+          21.0359917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "relation/17836686",
+        "name": "Nhà hát Tuổi Trẻ 2",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Mạc Thái Tông",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/relation/17836686"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79327901178331,
+          21.011838150000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "relation/20656551",
+        "name": "Hanoi Centre",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Phố Nguyễn Thái Học",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/relation/20656551"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83070791265823,
+          21.0306499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "relation/21576221",
+        "name": "Chợ Đồng Xa",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Mai Dịch",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/relation/21576221"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77450244537596,
+          21.04269745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "relation/21843768",
+        "name": "Phố đường tàu Hà Nội",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "leisure",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/relation/21843768"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84331968204773,
+          21.0295823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1003540406",
+        "name": "MM Mega Market Thăng Long",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Đường Phạm Văn Đồng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1003540406"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78007704472505,
+          21.05438535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1019040798",
+        "name": "Bảo tàng Tài nguyên rừng Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1019040798"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84689954568024,
+          20.9296212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1019050228",
+        "name": "Bảo tàng Công binh",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1019050228"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.80925781969613,
+          21.056194150000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1019050229",
+        "name": "Bảo tàng Binh chủng Hóa học",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Phỗ Phan Văn Trường",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1019050229"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78644369117578,
+          21.03912875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1019050231",
+        "name": "Bảo tàng Chiến thắng B52",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1019050231"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82609515205144,
+          21.0355466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1024232159",
+        "name": "Chợ Sóc Sơn",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1024232159"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85272158249487,
+          21.25695645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1040742615",
+        "name": "Biệt thự 49 Trần Hưng Đạo",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": "Phố Trần Hưng Đạo",
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1040742615"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8519186044708,
+          21.020837049999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1044297775",
+        "name": "Chợ Kim Lũ",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Ngõ 278 Kim Giang",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1044297775"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82077377732283,
+          20.978086400000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1062770997",
+        "name": "Chợ Phủ Quốc Oai",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1062770997"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.64232260774162,
+          20.99259995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1063191459",
+        "name": "Chợ Linh Lang",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "P. Linh Lang",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1063191459"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81033418888723,
+          21.034244649999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1074490447",
+        "name": "Chợ Vũ Xuân Thiều",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Vũ Xuân Thiều",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1074490447"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.91544357887491,
+          21.03090665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1083788958",
+        "name": "Nhà hát Kim Mã",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Kim Mã",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1083788958"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82728094114813,
+          21.0317124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1088223327",
+        "name": "Nhà hát Múa rối Việt Nam",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Đường Trường Chinh",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1088223327"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82153295008095,
+          21.0020229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1089076699",
+        "name": "Rạp Tháng 8",
+        "amenity": "cinema",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Hàng Bài",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1089076699"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8526010113566,
+          21.021466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1089984776",
+        "name": "Chợ Mía",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1089984776"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.46837251679462,
+          21.16191925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1090377184",
+        "name": "Chợ Phú Diễn",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1090377184"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.75812319174813,
+          21.05175005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1092144098",
+        "name": "TASCO Mall",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Nguyễn Văn Linh",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1092144098"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.89348766876037,
+          21.05082995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1114925845",
+        "name": "Chợ Ngọc Thụy 2",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1114925845"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8722030192301,
+          21.0611998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1114927597",
+        "name": "Chợ Thượng Thanh",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1114927597"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.89064605,
+          21.0696863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1116246887",
+        "name": "Chợ Nhà Xanh",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1116246887"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7860426463672,
+          21.037527500000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1116252727",
+        "name": "WinMart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Phố Trần Đăng Ninh",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1116252727"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79400650593021,
+          21.03820055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1117293832",
+        "name": "Chung cư The Nine",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Đường Phạm Văn Đồng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1117293832"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78015674734378,
+          21.04036655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1118112027",
+        "name": "Nhà hát Nhạc, Vũ kịch Việt Nam",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Ngõ Núi Trúc",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1118112027"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82313702719685,
+          21.03042435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1122930513",
+        "name": "Chợ Vàng",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1122930513"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.94203919105058,
+          21.0318136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1148571536",
+        "name": "Bảo tàng Lịch sử Quân sự Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Đại lộ Thăng Long",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1148571536"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7547058599987,
+          21.01158675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1153847221",
+        "name": "Chợ sinh viên",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1153847221"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.93523027813234,
+          21.005674550000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1157172138",
+        "name": "Chợ Tứ Hiệp",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1157172138"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85084004838498,
+          20.9422113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1162603502",
+        "name": "Quảng trường Ba Đình",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1162603502"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8357924731149,
+          21.03698665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1185203723",
+        "name": "Siêu thị Lan Chi",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Quốc lộ 32",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1185203723"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.41595383307015,
+          21.206157150000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1185629560",
+        "name": "Chợ Dục Tú",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1185629560"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.89613615944859,
+          21.11699215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1185901824",
+        "name": "Chợ Trung tâm Đông Anh",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1185901824"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84560939474854,
+          21.1384412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1187339538",
+        "name": "Chợ Phúc Lợi",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1187339538"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.92583769531993,
+          21.04296455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1188774710",
+        "name": "Siêu thị Long Bình",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1188774710"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86904174634668,
+          20.8727415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1188774711",
+        "name": "Siêu thị Lan Chi Thường Tín",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1188774711"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.87372403131295,
+          20.8703833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1189686007",
+        "name": "Nhà hát Hồ Gươm",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Hàng Bài",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1189686007"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85178006406899,
+          21.022170000000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1190941789",
+        "name": "Nhà hát Múa rối nước Thăng Long",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Đinh Tiên Hoàng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1190941789"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85345499758444,
+          21.03170435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1192808464",
+        "name": "Chợ Vồi",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1192808464"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86750671418145,
+          20.8656441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1192928626",
+        "name": "Lotte Mall West Lake Hanoi",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Võ Chí Công",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1192928626"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8125495568595,
+          21.0760187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1194336118",
+        "name": "Du lịch Ðầm Long Xanh",
+        "amenity": null,
+        "shop": null,
+        "tourism": "theme_park",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1194336118"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.34473984381924,
+          21.1697401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1194674329",
+        "name": "Trung tâm Dịch vụ Thương mại Thanh Trì",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1194674329"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84522114879238,
+          20.949354149999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1195179611",
+        "name": "Chợ Nhông",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1195179611"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.37682330973959,
+          21.226653749999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1196988284",
+        "name": "AEON Xuân Thủy",
+        "amenity": null,
+        "shop": "department_store",
+        "tourism": null,
+        "addr_street": "Đường Xuân Thủy",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1196988284"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78646021915675,
+          21.0373977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1199796076",
+        "name": "Chợ Phú Thịnh xã Phú Cường",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1199796076"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.39686665208828,
+          21.28999055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1202245901",
+        "name": "Di tích lưu niệm Tản Đà - Nguyễn Khắc Hiếu",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1202245901"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.30765612180656,
+          21.1853458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1202447567",
+        "name": "Chợ Xuân Đỉnh 2",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1202447567"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78760215848516,
+          21.0690649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1206047791",
+        "name": "Chợ Mỹ Đình",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1206047791"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77796753955448,
+          21.031012699999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1206331027",
+        "name": "Bảo tàng Đặc công",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1206331027"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.87447360394859,
+          20.916621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1212230635",
+        "name": "Chợ Đồng Xuân",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1212230635"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84967103908363,
+          21.0382556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1212720895",
+        "name": "Chợ Trâu Quỳ",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1212720895"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.93852734518791,
+          21.0121178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1213238763",
+        "name": "Chợ Quan Hoa",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1213238763"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.80006473319654,
+          21.0345888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1213759514",
+        "name": "Dàn nhạc Giao hưởng Việt Nam",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Đường Cầu Giấy",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1213759514"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79700701691176,
+          21.034495200000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1213883582",
+        "name": "Chợ Nghĩa Đô",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1213883582"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.80758973585336,
+          21.05205135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1213885337",
+        "name": "Chợ Cầu Giấy",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1213885337"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.80063346056838,
+          21.03016385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1215514484",
+        "name": "Múa rối nước Thăng Long Thành",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1215514484"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8408074596293,
+          21.035350100000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1219283151",
+        "name": "Quà tặng Tháng Năm",
+        "amenity": null,
+        "shop": "gift",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1219283151"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.834003,
+          21.03579595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1219283152",
+        "name": "Quà tặng Tháng Năm",
+        "amenity": null,
+        "shop": "gift",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1219283152"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83406192851844,
+          21.03606835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1219524639",
+        "name": "Bảo tàng Phòng không - Không quân",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Đường Trường Chinh",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1219524639"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82924209574325,
+          20.99954075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1219991538",
+        "name": "Tháp Hòa Phong",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1219991538"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.853313,
+          21.02633625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1229058093",
+        "name": "Chợ 337 Dịch Vọng",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1229058093"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79250800131292,
+          21.032596650000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1233492875",
+        "name": "Nhà hát Tuổi trẻ",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Ngô Thì Nhậm",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1233492875"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85330752456342,
+          21.0175809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1234036432",
+        "name": "Đông Phong Art Gallery",
+        "amenity": null,
+        "shop": null,
+        "tourism": "gallery",
+        "addr_street": "Phố Lý Đạo Thành",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1234036432"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8573158278754,
+          21.02521475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1235239091",
+        "name": "Siêu thị Hapromart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1235239091"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.93756574348325,
+          21.02046795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1235776416",
+        "name": "Lotus Mart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Phố Tô Hiến Thành",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1235776416"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85065874848993,
+          21.0134001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1238255167",
+        "name": "Phòng trưng bày K9",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1238255167"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.32624740286519,
+          21.11691695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1251537938",
+        "name": "Chợ Giang Biên",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1251537938"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.9166597489999,
+          21.0624504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1251617781",
+        "name": "Thuỷ đình",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1251617781"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79941459991304,
+          21.0399603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1253565814",
+        "name": "Chợ Vĩnh Tuy",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Vĩnh Tuy",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1253565814"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8715441585661,
+          21.00189295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1286768581",
+        "name": "Chợ đầu mối Nam Hà Nội",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1286768581"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.76097946606451,
+          20.9263129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1301719963",
+        "name": "Chợ Ngọc Hà",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1301719963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83164922667247,
+          21.033717250000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1308421316",
+        "name": "Rạp 2-9",
+        "amenity": "cinema",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Lê Lai",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1308421316"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.50595404186647,
+          21.1440087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1316353973",
+        "name": "Bảo tàng Vũ Khí",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1316353973"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.88132249934279,
+          21.06756865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1316901395",
+        "name": "An Nam Auto",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Phố Vũ Đức Thận",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1316901395"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.89209960613026,
+          21.055219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1322830850",
+        "name": "The LINC @ ParkCity Hanoi",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Lê Trọng Tấn",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1322830850"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.75648800802361,
+          20.96566505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1329845845",
+        "name": "WinMart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1329845845"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7544181063522,
+          21.006086500000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1329911729",
+        "name": "Kohnan",
+        "amenity": null,
+        "shop": "department_store",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1329911729"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.75335124939365,
+          21.00607445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1331638431",
+        "name": "CGV",
+        "amenity": "cinema",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1331638431"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86796938200436,
+          20.9936104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1331638454",
+        "name": "WinMart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1331638454"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86959867499999,
+          20.993877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1331638484",
+        "name": "Vinpearl Aquarium Times City",
+        "amenity": null,
+        "shop": null,
+        "tourism": "aquarium",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "leisure",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1331638484"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86789257500001,
+          20.9963717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/136161117",
+        "name": "Vincom Phạm Ngọc Thạch",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Phố Phạm Ngọc Thạch",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/136161117"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83201014484082,
+          21.0064031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/136247704",
+        "name": "H6 - Nhà truyền thống",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/136247704"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7847783,
+          21.04883015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/136258265",
+        "name": "Trung tâm Chiếu phim Quốc gia",
+        "amenity": "cinema",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Láng Hạ",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/136258265"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81586134999067,
+          21.0168273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1408786497",
+        "name": "Chợ May 10",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1408786497"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.91669712795297,
+          21.0380234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1415191319",
+        "name": "Chợ Hữu Bằng",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1415191319"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.6125036713794,
+          21.026017799999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1451711146",
+        "name": "Chợ Đồng Tâm",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Ngách 20 Ngõ Trại Cá",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1451711146"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84628073449554,
+          20.9951018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1454563862",
+        "name": "chợ Cầu",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1454563862"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.64064681654325,
+          21.125906999999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1462804113",
+        "name": "Chợ Dâu Mới",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1462804113"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84499493869356,
+          21.112250250000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1466037191",
+        "name": "Chợ Baza",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1466037191"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.94057889600873,
+          21.0857494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1466555491",
+        "name": "Chợ Đông Trù",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1466555491"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8767350413345,
+          21.07700905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1469977950",
+        "name": "Nhà hát Kịch nói Quân đội",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Ngõ 65 Phố Mai Dịch",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1469977950"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77380401029464,
+          21.039360799999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1481770886",
+        "name": "Chợ Tây Mỗ",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Cầu Cốc",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1481770886"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.74304838367595,
+          20.99878075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1482440123",
+        "name": "Chợ Đại Từ",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1482440123"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83269141409889,
+          20.9704731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1485575742",
+        "name": "Chợ Lắp Ghép 1/5",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1485575742"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84421366333402,
+          21.16997345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1489816479",
+        "name": "Sailor Mon - LePARC",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1489816479"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85900138337286,
+          20.96224945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1489816480",
+        "name": "Truely Vietnam - LePARC",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1489816480"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85936141718483,
+          20.9618886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1489816481",
+        "name": "Cowboy Town - LePARC",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1489816481"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85955688156703,
+          20.9613705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1489816482",
+        "name": "Hallyu - LePARC",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1489816482"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85940503754935,
+          20.960695649999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1489816483",
+        "name": "YOLO - LePARC",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1489816483"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85908095593612,
+          20.960351199999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1489816484",
+        "name": "The Cup - LePARC",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1489816484"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85855078625153,
+          20.96010675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1489816486",
+        "name": "LePARC by Gamuda",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1489816486"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85955396553345,
+          20.96118585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1497353878",
+        "name": "Chợ Láng Hạ",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1497353878"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.80789615576546,
+          21.0134425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1508726333",
+        "name": "Chợ đầu mối Minh Khai",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1508726333"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.73681166926531,
+          21.0505803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1516389781",
+        "name": "Chợ dân sinh Phú Đô",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1516389781"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.76313987933807,
+          21.01109585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1519545462",
+        "name": "Di tích ngôi nhà số 5D phố Hàm Long",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Phố Hàm Long",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1519545462"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8545160885737,
+          21.018414149999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1519545465",
+        "name": "Nhà lưu niệm Chủ tịch Hồ Chí Minh",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Ngõ 36 Phố Cầu Am",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1519545465"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7767367799633,
+          20.977456349999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1524902076",
+        "name": "Chợ Cầu Nghè",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1524902076"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.88669682169612,
+          20.9802142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1527121724",
+        "name": "Chợ Vĩnh Tuy",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1527121724"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.87545435812805,
+          20.98394285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1529746177",
+        "name": "Chợ Hoàng Mai",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1529746177"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8532902158685,
+          20.9910474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1537470845",
+        "name": "Chợ Cầu Bươu",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1537470845"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81149073820598,
+          20.954821199999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1541314407",
+        "name": "Chợ Thành Công B",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1541314407"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81523495684183,
+          21.022449950000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1546761141",
+        "name": "Chợ Lưu Phái",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1546761141"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85112230270211,
+          20.930187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1560427363",
+        "name": "Chợ Kim Quan",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1560427363"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.90197314552839,
+          21.05694975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1582895927",
+        "name": "Trung tâm thương mại The Garden",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Mễ Trì",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1582895927"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77771415453785,
+          21.0151814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1582902098",
+        "name": "Bảo tàng Mỹ thuật Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Phố Nguyễn Thái Học",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1582902098"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83704613737996,
+          21.0306897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1582903210",
+        "name": "Nhà triển lãm Mỹ thuật",
+        "amenity": null,
+        "shop": null,
+        "tourism": "gallery",
+        "addr_street": "Phố Ngô Quyền",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1582903210"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85500076552741,
+          21.0251127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1582903212",
+        "name": "Tràng Tiền Plaza",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Phố Hai Bà Trưng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1582903212"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85335081312674,
+          21.02477265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/1582903215",
+        "name": "Rạp Công Nhân",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Tràng Tiền",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/1582903215"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85483586832001,
+          21.0253784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/178995262",
+        "name": "Đền Ngọc Sơn",
+        "amenity": "place_of_worship",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/178995262"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85237633402963,
+          21.0307272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/185535416",
+        "name": "Nhà D67",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/185535416"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84048251139731,
+          21.037327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/185536369",
+        "name": "Triển lãm Tranh dân gian Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "gallery",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/185536369"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84011065457682,
+          21.0363967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/207178320",
+        "name": "Đền Quán Thánh",
+        "amenity": "place_of_worship",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Quán Thánh",
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/207178320"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8365874325718,
+          21.04300585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/207178342",
+        "name": "Nhà sàn Bác Hồ",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/207178342"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83315200000001,
+          21.038171300000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/208255133",
+        "name": "Bảo tàng Hà Nội",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Đường Phạm Hùng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/208255133"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78630904389652,
+          21.010013049999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/208571137",
+        "name": "Vincom Plaza Long Biên",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/208571137"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.9163608,
+          21.0509278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/220302249",
+        "name": "Chùa Trấn Quốc",
+        "amenity": "place_of_worship",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/220302249"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8368374555966,
+          21.0478837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/242518340",
+        "name": "Tháp nước Hàng Đậu",
+        "amenity": "events_venue",
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/242518340"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84741388343113,
+          21.04010165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/242518341",
+        "name": "Rạp xiếc Trung ương",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Trần Nhân Tông",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/242518341"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8424194970559,
+          21.01672585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/244377898",
+        "name": "Chợ Bún",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/244377898"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.92889165,
+          20.985378150000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/251612236",
+        "name": "Chợ Bằng A",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/251612236"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82185456178571,
+          20.96110135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/28847036",
+        "name": "Chợ Hàng Da",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/28847036"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84634745383778,
+          21.03146285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/28912942",
+        "name": "Nhà thờ Lớn",
+        "amenity": "place_of_worship",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Nhà Chung",
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/28912942"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84885664697529,
+          21.0286483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/291706038",
+        "name": "Bảo tàng lực lượng Tăng Thiết Giáp",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Đường Hoàng Quốc Việt",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/291706038"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79433793824657,
+          21.0466907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/291706206",
+        "name": "WinMart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Đường Hoàng Quốc Việt",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/291706206"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79645495338346,
+          21.046776450000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/340128580",
+        "name": "Nhà tù Hỏa Lò",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Phố Hỏa Lò",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/340128580"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84650929170047,
+          21.02542215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/344262457",
+        "name": "Chợ đầu mối phía Nam",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/344262457"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86233315423276,
+          20.98272375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/37629143",
+        "name": "Bảo tàng Hồ Chí Minh",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Phố Ngọc Hà",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/37629143"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83262940117086,
+          21.035616750000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/37933256",
+        "name": "Bảo tàng Lịch sử Quốc gia Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Phố Tràng Tiền",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/37933256"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85975990051139,
+          21.02413995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/37933258",
+        "name": "Bảo tàng Lịch sử Quốc gia Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Đường Trần Quang Khải",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/37933258"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85867158504117,
+          21.0252412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/409390951",
+        "name": "Trung tâm Lưu trữ và Triển lãm Ảnh Nghệ thuật Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Ngõ 3 Tôn Thất Thuyết",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/409390951"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78525760158351,
+          21.02616645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/457932534",
+        "name": "Hapro Thanh Xuân",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Nguyễn Trãi",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/457932534"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.80156239832019,
+          20.99087075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/479832688",
+        "name": "Viglacera Community Market",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/479832688"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.94578683396853,
+          21.0170624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/480826771",
+        "name": "Bảo tàng Văn học Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Ngõ 275 Âu Cơ",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/480826771"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82449561317972,
+          21.070643150000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/483273181",
+        "name": "Vườn Thực vật Hà Nội",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "leisure",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/483273181"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7550488442278,
+          21.05866605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/487142233",
+        "name": "Chợ Vẽ",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/487142233"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77828399756581,
+          21.09140575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/568394248",
+        "name": "Chợ Gia Thụy",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Ngách 640/21 Đường Nguyễn Văn Cừ",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/568394248"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.88750942025816,
+          21.05175645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/570571437",
+        "name": "Chợ Hợp Nhất",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Trung Kính",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/570571437"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7911899200694,
+          21.0207791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/570571770",
+        "name": "Nhà hát Ca múa nhạc Quân đội",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Đường Hồ Tùng Mậu",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/570571770"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77329746804476,
+          21.0388436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/570572174",
+        "name": "WinMart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Phố Đại La",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/570572174"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84443985,
+          20.9963876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/573038806",
+        "name": "Chợ Phú Gia",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/573038806"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81052114856527,
+          21.0854354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/593647007",
+        "name": "Trung tâm thương mại Chợ Mơ",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Bạch Mai",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/593647007"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8505864036352,
+          20.996902849999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/633559431",
+        "name": "Chợi Lịm",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/633559431"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.91397368418957,
+          20.73279775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/645296158",
+        "name": "Chợ Sơn Đồng",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/645296158"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.70356812189421,
+          21.047659799999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/650440567",
+        "name": "Chợ Yên Duyên",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/650440567"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.87087191804127,
+          20.96759905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/659860833",
+        "name": "Chợ Vân",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/659860833"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.91951301302718,
+          21.08675935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/659915516",
+        "name": "Chợ Vĩnh Phát",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/659915516"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.94721185,
+          21.07810445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/659915517",
+        "name": "Chợ Vải Ninh Hiệp",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/659915517"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.94853644889425,
+          21.07781325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/659915518",
+        "name": "Chợ Phú Điền",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/659915518"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.94802292629116,
+          21.0773386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/659915520",
+        "name": "Chợ Nành",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/659915520"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.94755052517839,
+          21.078913399999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/660703617",
+        "name": "Chợ Lã Côi",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/660703617"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.92007046008075,
+          21.0973712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/661138415",
+        "name": "Chợ Yên Thường",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/661138415"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.91743243552244,
+          21.0984779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/675940105",
+        "name": "Chợ Ngõ Chùa",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/675940105"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.87366679974085,
+          20.9447069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/696389268",
+        "name": "Đoan Môn",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/696389268"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84017474254003,
+          21.035256949999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/697326496",
+        "name": "Chùa Một Cột",
+        "amenity": "place_of_worship",
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": "Phố Ông Ích Khiêm",
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/697326496"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83361434322288,
+          21.035855499999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/698018249",
+        "name": "Nhà thờ Cửa Bắc",
+        "amenity": "place_of_worship",
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/698018249"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84050719321756,
+          21.0414367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/698273221",
+        "name": "Chợ Cống Vị",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/698273221"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81442047480068,
+          21.03726845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/699065704",
+        "name": "Chợ Cổ Nhuế",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/699065704"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7808800909234,
+          21.06068205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/699218395",
+        "name": "Chợ Thôn Trù",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/699218395"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77984645440768,
+          21.065698750000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/699905182",
+        "name": "Chợ Tam Đa",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/699905182"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8189366,
+          21.0430985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/700627459",
+        "name": "Chợ Cầu Đông",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/700627459"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85044455699482,
+          21.0379233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/700671941",
+        "name": "Chợ Châu Long",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/700671941"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84186621411308,
+          21.04388555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/700840688",
+        "name": "Rạp Chuông Vàng",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Hàng Bạc",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/700840688"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85218322822448,
+          21.034142449999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/700840697",
+        "name": "Nhà hát Kịch Hà Nội",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Tạ Hiện",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/700840697"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85188245023022,
+          21.0350514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/700840702",
+        "name": "Trung tâm Giao lưu văn hóa phố cổ Hà Nội",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/700840702"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85278159890109,
+          21.0355059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/700853373",
+        "name": "Nhà hát Hồng Hà",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/700853373"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84726267273551,
+          21.0315279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/702456227",
+        "name": "Chợ Ngô Sĩ Liên",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/702456227"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83927288017576,
+          21.0270719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/704134587",
+        "name": "Bảo tàng Công an Hà Nội",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Phố Lý Thường Kiệt",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/704134587"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84584368108808,
+          21.0242939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/704147278",
+        "name": "Bảo tàng Phụ nữ Việt Nam",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": "Phố Lý Thường Kiệt",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/704147278"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85159581561891,
+          21.023350649999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/704147333",
+        "name": "Bảo tàng Công an nhân dân",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/704147333"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84554743619047,
+          21.0225412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/704159180",
+        "name": "Chợ Gia Lâm",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/704159180"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.87549764809401,
+          21.0469808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/704159193",
+        "name": "Chợ Ngọc Lâm",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/704159193"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86480790300942,
+          21.04364015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/704250708",
+        "name": "Chợ Bồ Đề",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/704250708"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.87009294883924,
+          21.0339958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/704292524",
+        "name": "Chợ Ngọc Thuỵ",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/704292524"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86731811423053,
+          21.05564435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/704292579",
+        "name": "Chợ Gia Quất",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/704292579"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.87846852390783,
+          21.0536422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/709289367",
+        "name": "Đồng Tâm Mart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Phố Lê Thanh Nghị",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/709289367"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84255825,
+          21.001947899999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/740919090",
+        "name": "AEON Mall Hà Đông",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/740919090"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.75062510276376,
+          20.989450650000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/755113658",
+        "name": "Chợ Xanh, Định Công",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/755113658"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83382309049048,
+          20.984805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/755118877",
+        "name": "Mê Linh Plaza Hà Đông",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/755118877"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77183185092868,
+          20.96401305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/755377951",
+        "name": "Chợ Kim Giang",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Đường Kim Giang",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/755377951"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81516701888611,
+          20.982712550000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/762785874",
+        "name": "Chợ Kênh Đào",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/762785874"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.69782547632923,
+          20.7541876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/766661866",
+        "name": "Chợ Hồng Sơn",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/766661866"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.70687805622684,
+          20.7278415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/766661970",
+        "name": "Chợ Lai",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/766661970"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.72867511055456,
+          20.726273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/766662002",
+        "name": "Chợ Xuy Xá",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/766662002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.73417892651125,
+          20.7212751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/768420549",
+        "name": "Chợ Hương Sơn",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/768420549"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78641565819058,
+          20.613868699999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/768696755",
+        "name": "Chợ Tế Tiêu",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/768696755"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.74149590100723,
+          20.6851762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/769918654",
+        "name": "Chợ Văn Phú",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/769918654"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.6293388483465,
+          20.84690235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/770328954",
+        "name": "Bảo tàng đường Hồ Chí Minh",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/770328954"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.74814173493971,
+          20.95491925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/776437155",
+        "name": "Di tích Thành Cổ Loa",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/776437155"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.87352871316303,
+          21.114008300000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/776437162",
+        "name": "Bảo tàng thành Cổ Loa",
+        "amenity": null,
+        "shop": null,
+        "tourism": "museum",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/776437162"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8733546,
+          21.111558000000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/792416732",
+        "name": "Chợ Phượng",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Đường Đê Mới",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/792416732"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.70605022606318,
+          20.94898865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/839663172",
+        "name": "Vincom Mega Mall Smart City",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/839663172"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.75450530027624,
+          21.00588365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/839871353",
+        "name": "GO! Thăng Long",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Trần Duy Hưng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/839871353"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79299026408135,
+          21.0070044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/840041412",
+        "name": "AEON Mall Long Biên",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Cổ Linh",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/840041412"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.89995856946659,
+          21.02712305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/840215537",
+        "name": "Vincom Center",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Trần Duy Hưng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/840215537"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7955029691508,
+          21.006624199999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/840467994",
+        "name": "Trung tâm thương mại Artemis",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Phó Lê Trọng Tấn",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/840467994"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82837757644631,
+          20.9998438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/840803809",
+        "name": "Chợ Ngã Tư Sở",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/840803809"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81841490929718,
+          21.00255255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/840867180",
+        "name": "Chợ Kim Liên",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Lương Định Của",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/840867180"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8355442953756,
+          21.006002199999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/842611509",
+        "name": "Chợ Cống",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/842611509"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.69128430534855,
+          20.92367835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/843085954",
+        "name": "Thiên đường Bảo Sơn",
+        "amenity": null,
+        "shop": null,
+        "tourism": "theme_park",
+        "addr_street": "Đường Lê Trọng Tấn",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/843085954"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.73184582566336,
+          20.998060449999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/856836407",
+        "name": "Chợ Đồng Trúc",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/856836407"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.5729942774012,
+          20.9966175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/858242836",
+        "name": "BRG Mart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Phố Phạm Ngọc Thạch",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/858242836"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83331110862619,
+          21.007482699999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/858790614",
+        "name": "Trung tâm Nghệ thuật Âu Cơ",
+        "amenity": "arts_centre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phõ Huỳnh Thúc Kháng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/858790614"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81228817209677,
+          21.01845685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/858790615",
+        "name": "Nhà hát Ca, Múa, Nhạc Quốc gia Việt Nam",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phõ Huỳnh Thúc Kháng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/858790615"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81268306528958,
+          21.018190099999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/863234970",
+        "name": "Rạp Kim Đồng",
+        "amenity": "cinema",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Hàng Bài",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/863234970"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8532363961511,
+          21.023757099999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/871186115",
+        "name": "Trương Định Plaza",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Trương Định",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/871186115"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84670423801177,
+          20.98499435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/872969939",
+        "name": "Nhà hát Chèo Hà Nội",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Nguyễn Đình Chiểu",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/872969939"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84775699211282,
+          21.0161194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/880260998",
+        "name": "Chợ Nghĩa Tân",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/880260998"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79420499219788,
+          21.04513995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/885744701",
+        "name": "Chợ Thượng Đình",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/885744701"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81227761148935,
+          20.9982539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/888367936",
+        "name": "Chợ Khương Thượng",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/888367936"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83139070589431,
+          21.00555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/892577126",
+        "name": "MiniGood",
+        "amenity": null,
+        "shop": "department_store",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/892577126"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81470105460734,
+          21.00343545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/892577251",
+        "name": "Trung tâm nghệ thuật VCCA",
+        "amenity": null,
+        "shop": null,
+        "tourism": "gallery",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/892577251"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81490707672546,
+          21.00343855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/892577254",
+        "name": "WinMart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/892577254"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81616825345992,
+          21.003503950000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/892577255",
+        "name": "Daiso Japan",
+        "amenity": null,
+        "shop": "department_store",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/892577255"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8149037810354,
+          21.0024451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/892577389",
+        "name": "CGV",
+        "amenity": "cinema",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/892577389"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81598445569438,
+          21.0025147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/897568869",
+        "name": "Chợ",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/897568869"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77288306972875,
+          21.080961000000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/899221486",
+        "name": "Siêu thị AEON",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/899221486"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.89819263730305,
+          21.02801595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/899221563",
+        "name": "Daiso Japan",
+        "amenity": null,
+        "shop": "department_store",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/899221563"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.90037484365322,
+          21.0271281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/899221622",
+        "name": "MUJI",
+        "amenity": null,
+        "shop": "department_store",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/899221622"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.90046904410082,
+          21.026280300000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/899387289",
+        "name": "Siêu thị AEON",
+        "amenity": null,
+        "shop": "department_store",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/899387289"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.89818098457951,
+          21.0280158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/899387335",
+        "name": "Miniso",
+        "amenity": null,
+        "shop": "department_store",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/899387335"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.89997641057272,
+          21.02733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/899388714",
+        "name": "Chợ Quỳnh Mai",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/899388714"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86127383618937,
+          20.999115500000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/899476429",
+        "name": "Siêu thị AEON",
+        "amenity": null,
+        "shop": "department_store",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/899476429"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.89820890104967,
+          21.0280202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/899476441",
+        "name": "CGV",
+        "amenity": "cinema",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/899476441"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.90032436260654,
+          21.02611245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/901113612",
+        "name": "Interserco",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/901113612"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78069594831783,
+          21.02824115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/904135117",
+        "name": "Tôm Mart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Phố Nam Đồng",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/904135117"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8324623941431,
+          21.01290375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/908992994",
+        "name": "Siêu thị điện máy HC",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Nguyễn Văn Linh",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/908992994"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.9188806029526,
+          21.02894405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/911712331",
+        "name": "Vincom Mega Mall Ocean Park",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/911712331"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.95955379446849,
+          20.9939238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/916528072",
+        "name": "Chợ Vân Đình",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/916528072"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77219221693593,
+          20.725969749999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/921987261",
+        "name": "Chợ Nghệ",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/921987261"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.50636076615166,
+          21.137333249999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/921987265",
+        "name": "Nhà hát Sơn Tây",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/921987265"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.50238013560669,
+          21.1409401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/921987266",
+        "name": "Thành cổ Sơn Tây",
+        "amenity": null,
+        "shop": null,
+        "tourism": "attraction",
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "culture",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/921987266"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.50451369314564,
+          21.1391975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/930229621",
+        "name": "Chợ Long Biên",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/930229621"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.85099120892356,
+          21.0414363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/939812622",
+        "name": "Chợ Hà Đông",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/939812622"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.77969975611606,
+          20.96986595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/943911446",
+        "name": "Chợ Thái Hà",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/943911446"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82272908164737,
+          21.013986600000003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/946707941",
+        "name": "Mê Linh Plaza",
+        "amenity": null,
+        "shop": "mall",
+        "tourism": null,
+        "addr_street": "Đường Võ Văn Kiệt",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/946707941"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.78283763515843,
+          21.186721300000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/954362675",
+        "name": "MM Mega Market Hoàng Mai",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Đường Tam Trinh",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/954362675"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.86607818975723,
+          20.9695041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/955951931",
+        "name": "Nhà hát huyện Đan Phượng",
+        "amenity": "theatre",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/955951931"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.67389491809456,
+          21.0842594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/957452577",
+        "name": "Chợ Kim Giang",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/957452577"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.81446840195491,
+          20.983900849999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/965816709",
+        "name": "Chợ Trung Hoà",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/965816709"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79863820726665,
+          21.0112579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/965945328",
+        "name": "Chợ Trung Kính",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": "Phố Trung Kính",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/965945328"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7993204565757,
+          21.0131926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/966146652",
+        "name": "Vitalmart",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/966146652"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.79620322577782,
+          21.011587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/966677780",
+        "name": "WinMart",
+        "amenity": null,
+        "shop": "supermarket",
+        "tourism": null,
+        "addr_street": "Phố Trúc Khê",
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/966677780"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.80821660080794,
+          21.01576745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/967022598",
+        "name": "Chợ làng Miêu Nha",
+        "amenity": "marketplace",
+        "shop": null,
+        "tourism": null,
+        "addr_street": null,
+        "adm1_pcode": "VN101",
+        "landmark_group": "",
+        "addr_city": "Hà Nội",
+        "source": "https://www.openstreetmap.org/way/967022598"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.73776950276317,
+          21.01567405
+        ]
+      }
+    }
+  ]
+}
